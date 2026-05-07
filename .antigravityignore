@@ -1,0 +1,24 @@
+# Antigravity Ignore File
+
+# Build & System Directories
+build/
+app/build/
+.gradle/
+.idea/
+.kotlin/
+.vscode/
+
+# Build and Error Logs
+build_log*.txt
+app_errors.txt
+final_err*.txt
+build_errors.log
+err*.txt
+
+# Heavy Assets & Documentation
+ARTsFellow_Project_Report_2026.docx
+ARTsFellow_UML.mdj
+
+# Figma Data Dumps
+figma_file.json
+figma_data.json

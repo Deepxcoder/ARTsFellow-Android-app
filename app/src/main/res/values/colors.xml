@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_black">#FF000000</color>
+    <color name="brand_white">#FFFFFFFF</color>
+    <color name="figma_teal">#5A9191</color>
+    <color name="secondary_cyan">#A8E6CF</color>
+</resources>

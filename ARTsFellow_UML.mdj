@@ -1,0 +1,146 @@
+{
+  "_type": "Project",
+  "_id": "8252f31f8c804f569137241d",
+  "name": "ARTsFellow UML Project",
+  "ownedElements": [
+    {
+      "_type": "UMLModel",
+      "_id": "d7b15fbf97f942b39aa0ed45",
+      "name": "ARTsFellow Architecture",
+      "ownedElements": [
+        {
+          "_type": "UMLUseCaseDiagram",
+          "_id": "7b2812cebe44491f842a679c",
+          "name": "Marketplace Use Cases",
+          "ownedViews": []
+        },
+        {
+          "_type": "UMLActor",
+          "_id": "7a3a1842c72e49c78ddfc0de",
+          "name": "Customer"
+        },
+        {
+          "_type": "UMLActor",
+          "_id": "390d7bb229634088a758ed50",
+          "name": "Artist"
+        },
+        {
+          "_type": "UMLActor",
+          "_id": "273993975231440b9b9ef22b",
+          "name": "Administrator"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "5a88e84cba2d42d48d74a72d",
+          "name": "Browse Art Gallery"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "af5f9e2df4b84fd592c514b5",
+          "name": "Place Real-time Bid"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "9ceb0e88f1f4433d8cd6132b",
+          "name": "Register as Professional Artist"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "2fed9f54e1d94b6bbacf6d1e",
+          "name": "Manage Platform Requests"
+        },
+        {
+          "_type": "UMLClassDiagram",
+          "_id": "7203489ebaee442d8cbfce64",
+          "name": "Clean Architecture Classes"
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "3b421271491a4ffe8dfb639b",
+          "name": "AuthViewModel",
+          "operations": [
+            {
+              "_type": "UMLOperation",
+              "_id": "a9dcec5f46bf4421ac1c2c9c",
+              "name": "signInWithEmail(email, pass)"
+            },
+            {
+              "_type": "UMLOperation",
+              "_id": "f11899404d1b424593963ed5",
+              "name": "handleEmailLink(email, url)"
+            }
+          ]
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "3a0313d8956f47ff89bc18b7",
+          "name": "AuthRepositoryImpl",
+          "attributes": [
+            {
+              "_type": "UMLAttribute",
+              "_id": "fe70e4a4b5ad442bbd6339c4",
+              "name": "auth: FirebaseAuth"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "98c8709729144653980282bb",
+              "name": "firestore: FirebaseFirestore"
+            }
+          ]
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "92f1a30b687145f4b98efdac",
+          "name": "UserAccount",
+          "attributes": [
+            {
+              "_type": "UMLAttribute",
+              "_id": "0f42e94013e84dc8b0f38bde",
+              "name": "uid: String"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "23224383d98e49b7b4b0dbbd",
+              "name": "role: UserRole"
+            }
+          ]
+        },
+        {
+          "_type": "UMLCollaboration",
+          "_id": "0ac5ef7e38d747abb0215e81",
+          "name": "Bidding Interaction",
+          "ownedElements": [
+            {
+              "_type": "UMLInteraction",
+              "_id": "149dd0cd14714ae4a1a73735",
+              "name": "Place Bid Sequence",
+              "participants": [
+                {
+                  "_type": "UMLLifeline",
+                  "_id": "e7ae95baadcc4a36a89ddb62",
+                  "name": "User",
+                  "represent": {
+                    "_ref": "7a3a1842c72e49c78ddfc0de"
+                  }
+                },
+                {
+                  "_type": "UMLLifeline",
+                  "_id": "7caca7f7cd5449d09a3d7a80",
+                  "name": "DetailsScreen"
+                },
+                {
+                  "_type": "UMLLifeline",
+                  "_id": "1a3c9956a9bb4ed3a564e6f3",
+                  "name": "AuthViewModel",
+                  "represent": {
+                    "_ref": "3b421271491a4ffe8dfb639b"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

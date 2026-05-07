@@ -1,0 +1,4 @@
+# Project Guidelines
+
+- **Change Tracking**: Every modification, addition, or deletion made to the codebase must be documented in [version.md](file:///d:/Application/Antigravity data/ARTsFellow Android app/version.md).
+- **Format**: Follow the [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) format for entries in `version.md`.

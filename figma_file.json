@@ -1,0 +1,870 @@
+{
+  "document": {
+    "id": "0:0",
+    "name": "Document",
+    "type": "DOCUMENT",
+    "scrollBehavior": "SCROLLS",
+    "children": [
+      "@{id=0:1; name=Page 1; type=CANVAS; scrollBehavior=SCROLLS; children=System.Object[]; backgroundColor=; prototypeStartNodeID=1:2; flowStartingPoints=System.Object[]; prototypeDevice=; exportSettings=System.Object[]}"
+    ]
+  },
+  "components": {
+    "9:989": {
+      "key": "63ec6550b544f4204bd236dc5957e4bd9117c22e",
+      "name": "Property 1=Android Compact - 1",
+      "description": "",
+      "remote": false,
+      "componentSetId": "9:990",
+      "documentationLinks": ""
+    },
+    "172:815": {
+      "key": "91bce593979098f250d592ddcb560434db4ba059",
+      "name": "Property 1=Default",
+      "description": "",
+      "remote": false,
+      "componentSetId": "172:816",
+      "documentationLinks": ""
+    },
+    "3:27": {
+      "key": "6b3ddfccde4656c941d5faa20652efd699144cbc",
+      "name": "Property 1=Password",
+      "description": "",
+      "remote": false,
+      "componentSetId": "3:28",
+      "documentationLinks": ""
+    },
+    "3:44": {
+      "key": "33acf8a357a35e368090088779567bd48be82045",
+      "name": "ICON SET BAR/Variant4",
+      "description": "",
+      "remote": false,
+      "documentationLinks": ""
+    },
+    "3:40": {
+      "key": "87a06e16999c33c7f22ac43219008957e3064dc9",
+      "name": "ICON SET BAR/Variant4",
+      "description": "",
+      "remote": false,
+      "documentationLinks": ""
+    },
+    "3:26": {
+      "key": "ff40f9cee1d131247e5c7ca6e5d345d5c167ab8e",
+      "name": "Property 1=OTP",
+      "description": "",
+      "remote": false,
+      "componentSetId": "3:28",
+      "documentationLinks": ""
+    },
+    "3:25": {
+      "key": "97f6e863af555c87916bcb6cf5d933b61833c477",
+      "name": "Property 1=QR",
+      "description": "",
+      "remote": false,
+      "componentSetId": "3:28",
+      "documentationLinks": ""
+    },
+    "4:637": {
+      "key": "10ecf50fa2d0b5ab3777f0ceed8ced46bdc58907",
+      "name": "Type=Flat, Thickness=4 dp, Step=0",
+      "description": "",
+      "remote": true,
+      "componentSetId": "4:636",
+      "documentationLinks": ""
+    },
+    "4:614": {
+      "key": "c59026c803e6e3dcc8f3877c094c44507e8023b6",
+      "name": ".Building Blocks/Progress indicator/Width 4/Track",
+      "description": "",
+      "remote": true,
+      "documentationLinks": ""
+    },
+    "9:995": {
+      "key": "10782655b0f05ada480a5ad0a59c07d0bfd80e78",
+      "name": "Property 1=Variant5",
+      "description": "",
+      "remote": false,
+      "componentSetId": "9:990",
+      "documentationLinks": ""
+    },
+    "9:988": {
+      "key": "8d9153d56d40fac493f8927467ec2d552b71125e",
+      "name": "Property 1=Android Compact - 3",
+      "description": "",
+      "remote": false,
+      "componentSetId": "9:990",
+      "documentationLinks": ""
+    },
+    "9:986": {
+      "key": "1cec055c46561a06b31c17472046f78d00903518",
+      "name": "Property 1=Android Compact - 4",
+      "description": "",
+      "remote": false,
+      "componentSetId": "9:990",
+      "documentationLinks": ""
+    },
+    "9:987": {
+      "key": "f9b21f426adfb276a47b4d17a04d1415a2d0301b",
+      "name": "Property 1=Android Compact - 2",
+      "description": "",
+      "remote": false,
+      "componentSetId": "9:990",
+      "documentationLinks": ""
+    },
+    "50:261": {
+      "key": "e404d419718a770a3111630f7c524849a316acae",
+      "name": "Property 1=Android Compact - 1",
+      "description": "",
+      "remote": false,
+      "componentSetId": "50:260",
+      "documentationLinks": ""
+    },
+    "50:280": {
+      "key": "26495089aaa16f3d98c5707502938c5842813fd7",
+      "name": "Property 1=Variant5",
+      "description": "",
+      "remote": false,
+      "componentSetId": "50:260",
+      "documentationLinks": ""
+    },
+    "50:299": {
+      "key": "f243fe7e02d47727b5bd56823a2f26ebbf3cdbd4",
+      "name": "Property 1=Android Compact - 3",
+      "description": "",
+      "remote": false,
+      "componentSetId": "50:260",
+      "documentationLinks": ""
+    },
+    "50:318": {
+      "key": "23d7a637b12cbf83b82b59268eac0a1fb0c0f6f9",
+      "name": "Property 1=Android Compact - 4",
+      "description": "",
+      "remote": false,
+      "componentSetId": "50:260",
+      "documentationLinks": ""
+    },
+    "50:337": {
+      "key": "3ee35e79c08c26d46e36941eb533af0862943ffd",
+      "name": "Property 1=Android Compact - 2",
+      "description": "",
+      "remote": false,
+      "componentSetId": "50:260",
+      "documentationLinks": ""
+    },
+    "116:1081": {
+      "key": "7835179414ad59929384128ce023350dd33fef68",
+      "name": "Search",
+      "description": "",
+      "remote": true,
+      "documentationLinks": ""
+    },
+    "116:1074": {
+      "key": "6aef810ac85af8fb1242936bc3402d9444738e1c",
+      "name": "Plus",
+      "description": "",
+      "remote": true,
+      "documentationLinks": ""
+    },
+    "116:1087": {
+      "key": "af3bc6937e186ba5ff7a47bc0f7504b4fbc469c9",
+      "name": "3D Avatars / 16",
+      "description": "A young adult holding a standing grab handle on a light blue backdrop. They have dark skin, dark eyes, are wearing a yellow shirt with blue headphones and a pink head scarf that comes to a knot at the top.",
+      "remote": true,
+      "documentationLinks": ""
+    },
+    "116:1195": {
+      "key": "b988ea4a640cfecef2334f91ce0c4c1d836e1faa",
+      "name": "3D Avatars / 27",
+      "description": "A young adult with a young child on their shoulders. The adult has short, blue hair, light skin and dark eyes. They are wearing an orange shirt and is holding the child's feet and a paper cone filled with cotton candy. The child is wearing all red with white sneakers. Both characters are on a yellow backdrop.",
+      "remote": true,
+      "documentationLinks": ""
+    },
+    "116:1201": {
+      "key": "ea8263ec3a94812bd5d486df5e9efaa4d856cc84",
+      "name": "3D Avatars / 23",
+      "description": "A 3D render in a cartoon like style of a bike messenger on a light yellow backdrop. They have a light skin tone and are wearing a red helmet with orange circular eye glasses. They are in all blue with a black backpack that is filled with documents.",
+      "remote": true,
+      "documentationLinks": ""
+    },
+    "116:1198": {
+      "key": "a54f1c54dc457bc67bbbb08b069c2e1bc2d4d356",
+      "name": "3D Avatars / 29",
+      "description": "A graffiti artist spraying green spray paint stands looking right in front of a light yellow backdrop. They have light skin, long brown hair, dark eyes, and they are wearing a blue turtleneck sweater with a yellow beanie hat. ",
+      "remote": true,
+      "documentationLinks": ""
+    },
+    "116:1204": {
+      "key": "cb7c978b4f1ea77f243727bbfed5d5105ae307fb",
+      "name": "3D Avatars / 20",
+      "description": "A young teacher stands in front of a green chalkboard . One hand is pointing to an equation of E = MC squared and the other is on her hip. The woman has dark skin, light hair that is styled in a bun, a yellow long sleeve shirt with green pants and a black belt. She is wearing a white ID tag around her neck.",
+      "remote": true,
+      "documentationLinks": ""
+    },
+    "116:1208": {
+      "key": "64e7d6919110443dbb6f2bf0951a549b795775ff",
+      "name": "3D Avatars / 17",
+      "description": "A young, dark-skin doctor stands in front of a pink backdrop in a medical facemask. They are holding a clipboard looking like they are taking notes after a procedure. ",
+      "remote": true,
+      "documentationLinks": ""
+    },
+    "116:1211": {
+      "key": "26fc6dc8630017f4cc236c31b4662626533cf919",
+      "name": "3D Avatars / 10",
+      "description": "A light skin-tone bald man, with a big brown beard is smirking as he holds a puppy that is licking his face. They are on a green backdrop, wearing a sleeveless blue tank top, and they have flames and star tattoos ",
+      "remote": true,
+      "documentationLinks": ""
+    },
+    "116:1192": {
+      "key": "ed4dd15c23f84f0bbb4e56d0bd63887508ea7386",
+      "name": "3D Avatars / 12",
+      "description": "A young adult with long blue hair, dark-colored eyes, and light skin tone against a yellow background. They are wearing a red shirt and a cochlear ear piece. They have their fingers together and hand positioned upward, resting against their chin. They motion their hand forward, smiling slightly. With this motion, they are saying thank you in sign language.",
+      "remote": true,
+      "documentationLinks": ""
+    },
+    "187:1153": {
+      "key": "5d9c12b84b2c4c8fc1ad0b7e5e38559ce61fd040",
+      "name": "Property 1=Frame 50",
+      "description": "",
+      "remote": false,
+      "componentSetId": "187:1157",
+      "documentationLinks": ""
+    },
+    "152:905": {
+      "key": "dca5414cf1d57b4e98539f2a28a2972112df0621",
+      "name": "Phone",
+      "description": "",
+      "remote": true,
+      "documentationLinks": ""
+    },
+    "120:712": {
+      "key": "f5b06be2536a7afb55519fa6b138cbc96b82f281",
+      "name": "add_circle",
+      "description": "",
+      "remote": true,
+      "documentationLinks": ""
+    },
+    "120:718": {
+      "key": "8d36d87ace5812155fcdb2f0c4d5da0ecca709f2",
+      "name": "Camera",
+      "description": "",
+      "remote": true,
+      "documentationLinks": ""
+    },
+    "120:725": {
+      "key": "55b235a86e84288f19779d0fe5bf313f8f410473",
+      "name": "mic",
+      "description": "",
+      "remote": true,
+      "documentationLinks": ""
+    },
+    "120:730": {
+      "key": "ee515ac61ecff1c3c448b83a83e24888504d614f",
+      "name": "Arrow up",
+      "description": "",
+      "remote": true,
+      "documentationLinks": ""
+    },
+    "150:863": {
+      "key": "2b1d68984479dffb0b40eb46706043870182b162",
+      "name": "Property 1=Frame 21",
+      "description": "",
+      "remote": false,
+      "componentSetId": "150:864",
+      "documentationLinks": ""
+    },
+    "150:862": {
+      "key": "046cdd35302e641111c92c861b9aa18b53fe79eb",
+      "name": "Property 1=Frame 22",
+      "description": "",
+      "remote": false,
+      "componentSetId": "150:864",
+      "documentationLinks": ""
+    },
+    "150:861": {
+      "key": "9343bca3e2daa4cfac54c2d8a41a14c57c064f76",
+      "name": "Property 1=Frame 20",
+      "description": "",
+      "remote": false,
+      "componentSetId": "150:864",
+      "documentationLinks": ""
+    },
+    "150:860": {
+      "key": "a21c9de8398cacf3c9db722a76db6ded1c121e97",
+      "name": "Property 1=Frame 19",
+      "description": "",
+      "remote": false,
+      "componentSetId": "150:864",
+      "documentationLinks": ""
+    },
+    "150:876": {
+      "key": "6a28131830957cc186acd12d8aa2873d5d59669d",
+      "name": "Property 1=Revenue",
+      "description": "",
+      "remote": false,
+      "componentSetId": "150:877",
+      "documentationLinks": ""
+    },
+    "150:878": {
+      "key": "2e7d8fe71c97cd6086ecb405ebc7377b4e6046bb",
+      "name": "Property 1=Artwork",
+      "description": "",
+      "remote": false,
+      "componentSetId": "150:877",
+      "documentationLinks": ""
+    },
+    "150:886": {
+      "key": "7e4c9e4daa557e292f0856cce754ec792fb0adf3",
+      "name": "Property 1=Pending Request",
+      "description": "",
+      "remote": false,
+      "componentSetId": "150:877",
+      "documentationLinks": ""
+    },
+    "150:894": {
+      "key": "741c81ee149d15dc6a00fbb25a67527835b1866f",
+      "name": "Property 1=Variant4",
+      "description": "",
+      "remote": false,
+      "componentSetId": "150:877",
+      "documentationLinks": ""
+    },
+    "172:817": {
+      "key": "3e683684f1b6a9f92569ac92fe0facb5cfdcb4b0",
+      "name": "Property 1=Variant2",
+      "description": "",
+      "remote": false,
+      "componentSetId": "172:816",
+      "documentationLinks": ""
+    },
+    "187:1156": {
+      "key": "6562a676b9808e4e5eaa4abc6bb2c5d2552c6154",
+      "name": "Property 1=Frame 48",
+      "description": "",
+      "remote": false,
+      "componentSetId": "187:1157",
+      "documentationLinks": ""
+    },
+    "187:1155": {
+      "key": "48ac4a4f2d5cb0fa01b2b39d56deb97a7301abeb",
+      "name": "Property 1=Frame 53",
+      "description": "",
+      "remote": false,
+      "componentSetId": "187:1157",
+      "documentationLinks": ""
+    },
+    "187:1154": {
+      "key": "9d9bfbdfd9ba01f0a0f1cb6d99d5175973871753",
+      "name": "Property 1=Frame 52",
+      "description": "",
+      "remote": false,
+      "componentSetId": "187:1157",
+      "documentationLinks": ""
+    },
+    "187:1152": {
+      "key": "1905466d220994fa78fc08b7e65905ac8536b8aa",
+      "name": "Property 1=Frame 51",
+      "description": "",
+      "remote": false,
+      "componentSetId": "187:1157",
+      "documentationLinks": ""
+    },
+    "239:1156": {
+      "key": "5662a90904cba28311e9da6531b33ab3d5220554",
+      "name": "State=Idle (No Platter), Size=Regular",
+      "description": "",
+      "remote": true,
+      "componentSetId": "239:1149",
+      "documentationLinks": ""
+    },
+    "261:1112": {
+      "key": "0bc713450da5cf2f78c9d0894f593c157f340d3c",
+      "name": "Property 1=Default",
+      "description": "",
+      "remote": false,
+      "componentSetId": "261:1113",
+      "documentationLinks": ""
+    },
+    "261:919": {
+      "key": "065374eb7175792f155290f93daa9a87ad22e1ff",
+      "name": "Property 1=Default",
+      "description": "",
+      "remote": false,
+      "componentSetId": "261:927",
+      "documentationLinks": ""
+    },
+    "261:906": {
+      "key": "b6b2eca31da937ce5e83df1802b3e25dc28945bc",
+      "name": "Chevron down",
+      "description": "",
+      "remote": true,
+      "documentationLinks": ""
+    },
+    "266:1201": {
+      "key": "55fd5b4bd869766623ac20e0b8a865339ce4e5a0",
+      "name": "Property 1=Default",
+      "description": "",
+      "remote": false,
+      "componentSetId": "266:1202",
+      "documentationLinks": ""
+    },
+    "266:985": {
+      "key": "a7be017127a8721c7de6146123a96356afba44d5",
+      "name": "Size=48",
+      "description": "",
+      "remote": true,
+      "componentSetId": "266:984",
+      "documentationLinks": ""
+    },
+    "266:1000": {
+      "key": "730e4bed5176c89c3906a8bc7084e5f2c6951b18",
+      "name": "Property 1=Default",
+      "description": "",
+      "remote": false,
+      "componentSetId": "266:1001",
+      "documentationLinks": ""
+    },
+    "281:1095": {
+      "key": "5b33162cb97f9b4840cdbc6270fb57b87e1cd587",
+      "name": "Property 1=25%",
+      "description": "",
+      "remote": false,
+      "componentSetId": "281:1102",
+      "documentationLinks": ""
+    },
+    "261:928": {
+      "key": "0c06c60dfa1bebca1e1348c5a90f3c2e675bb634",
+      "name": "Property 1=Variant2",
+      "description": "",
+      "remote": false,
+      "componentSetId": "261:927",
+      "documentationLinks": ""
+    },
+    "261:944": {
+      "key": "b1b41914b6f7464fd1f75418f3bce409e81981fe",
+      "name": "Property 1=Variant3",
+      "description": "",
+      "remote": false,
+      "componentSetId": "261:927",
+      "documentationLinks": ""
+    },
+    "261:950": {
+      "key": "1cf23a2a8234069d9158e82b503365830926e889",
+      "name": "Property 1=Variant4",
+      "description": "",
+      "remote": false,
+      "componentSetId": "261:927",
+      "documentationLinks": ""
+    },
+    "261:956": {
+      "key": "ca1549b6c1fbd0a65435f8b3f5fc271ced9c6063",
+      "name": "Property 1=Variant5",
+      "description": "",
+      "remote": false,
+      "componentSetId": "261:927",
+      "documentationLinks": ""
+    },
+    "261:962": {
+      "key": "fd8bfb94c97efe807f927438801814af49b13366",
+      "name": "Property 1=Variant6",
+      "description": "",
+      "remote": false,
+      "componentSetId": "261:927",
+      "documentationLinks": ""
+    },
+    "261:968": {
+      "key": "6339504bdfd5eeb86ba7c998058087106b127a86",
+      "name": "Property 1=Variant7",
+      "description": "",
+      "remote": false,
+      "componentSetId": "261:927",
+      "documentationLinks": ""
+    },
+    "261:974": {
+      "key": "4c461e03e5a5dd83ed6d8d0144d218c082aaf13a",
+      "name": "Property 1=Variant8",
+      "description": "",
+      "remote": false,
+      "componentSetId": "261:927",
+      "documentationLinks": ""
+    },
+    "261:1114": {
+      "key": "430ee04d568541b0a667c803d993aee30a225a7d",
+      "name": "Property 1=Variant2",
+      "description": "",
+      "remote": false,
+      "componentSetId": "261:1113",
+      "documentationLinks": ""
+    },
+    "261:1073": {
+      "key": "dbd367402c7d1e83730dfafd99cada4de84532b1",
+      "name": "Property 1=Default",
+      "description": "",
+      "remote": false,
+      "componentSetId": "261:1074",
+      "documentationLinks": ""
+    },
+    "261:1075": {
+      "key": "9addeb9558c9a149a7cfeba0ac98adf95de0d44a",
+      "name": "Property 1=Variant2",
+      "description": "",
+      "remote": false,
+      "componentSetId": "261:1074",
+      "documentationLinks": ""
+    },
+    "266:1002": {
+      "key": "6f2a93fed2558bbf056f484552083fcff71e4455",
+      "name": "Property 1=Variant2",
+      "description": "",
+      "remote": false,
+      "componentSetId": "266:1001",
+      "documentationLinks": ""
+    },
+    "266:1029": {
+      "key": "c0b9faa47477ee13796b87d3e7adb75fe7ac1041",
+      "name": "Property 1=Variant3",
+      "description": "",
+      "remote": false,
+      "componentSetId": "266:1001",
+      "documentationLinks": ""
+    },
+    "266:1033": {
+      "key": "8edde4b2aa6c6467efc2786fa4adc488fccc7cb5",
+      "name": "Property 1=Variant4",
+      "description": "",
+      "remote": false,
+      "componentSetId": "266:1001",
+      "documentationLinks": ""
+    },
+    "266:1037": {
+      "key": "e269c72cd7f8e98fe3298f4ae912755215afc9df",
+      "name": "Property 1=Variant5",
+      "description": "",
+      "remote": false,
+      "componentSetId": "266:1001",
+      "documentationLinks": ""
+    },
+    "266:1041": {
+      "key": "06d5b2cd8961924d320e440aa217391a42bbb732",
+      "name": "Property 1=Variant6",
+      "description": "",
+      "remote": false,
+      "componentSetId": "266:1001",
+      "documentationLinks": ""
+    },
+    "266:1045": {
+      "key": "227e37f5f99448e11e3c10add9e8c16a1411a4ae",
+      "name": "Property 1=Variant7",
+      "description": "",
+      "remote": false,
+      "componentSetId": "266:1001",
+      "documentationLinks": ""
+    },
+    "266:1049": {
+      "key": "5be9156964f50dbf37e58bdf8ee4699d0b876c2b",
+      "name": "Property 1=Variant8",
+      "description": "",
+      "remote": false,
+      "componentSetId": "266:1001",
+      "documentationLinks": ""
+    },
+    "266:1053": {
+      "key": "62a4b7533ff0ef902d919ad2590b934ca82f3c27",
+      "name": "Property 1=Variant9",
+      "description": "",
+      "remote": false,
+      "componentSetId": "266:1001",
+      "documentationLinks": ""
+    },
+    "266:1057": {
+      "key": "d8d63cd010ff2c885a26cbb4a26095e7981a1684",
+      "name": "Property 1=Variant10",
+      "description": "",
+      "remote": false,
+      "componentSetId": "266:1001",
+      "documentationLinks": ""
+    },
+    "266:1061": {
+      "key": "8e9ffd16e1b13e051162f0b6357bc9daeb520ffc",
+      "name": "Property 1=Variant11",
+      "description": "",
+      "remote": false,
+      "componentSetId": "266:1001",
+      "documentationLinks": ""
+    },
+    "266:1065": {
+      "key": "4c13cf5d8ad45a068bb13b6376d813f0eb36e21f",
+      "name": "Property 1=Variant12",
+      "description": "",
+      "remote": false,
+      "componentSetId": "266:1001",
+      "documentationLinks": ""
+    },
+    "266:1069": {
+      "key": "631999e21143a4e1dfe02a7f7829c41ab2a0b127",
+      "name": "Property 1=Variant13",
+      "description": "",
+      "remote": false,
+      "componentSetId": "266:1001",
+      "documentationLinks": ""
+    },
+    "266:1073": {
+      "key": "eba7d90da224ef43867c94e0592eb5224374c24a",
+      "name": "Property 1=Variant14",
+      "description": "",
+      "remote": false,
+      "componentSetId": "266:1001",
+      "documentationLinks": ""
+    },
+    "266:1077": {
+      "key": "e857b3610487116546b41c3c3dbb65fadbc99349",
+      "name": "Property 1=Variant15",
+      "description": "",
+      "remote": false,
+      "componentSetId": "266:1001",
+      "documentationLinks": ""
+    },
+    "266:1081": {
+      "key": "d79e78cdf5c18db5f49908762bc42161e9f3759a",
+      "name": "Property 1=Variant16",
+      "description": "",
+      "remote": false,
+      "componentSetId": "266:1001",
+      "documentationLinks": ""
+    },
+    "266:1203": {
+      "key": "86f0259383c88f19403168222e68816c0657a813",
+      "name": "Property 1=Variant2",
+      "description": "",
+      "remote": false,
+      "componentSetId": "266:1202",
+      "documentationLinks": ""
+    },
+    "266:1211": {
+      "key": "9c1922b42ac508cb62642dfd3a587c985f689ecb",
+      "name": "Property 1=Variant3",
+      "description": "",
+      "remote": false,
+      "componentSetId": "266:1202",
+      "documentationLinks": ""
+    },
+    "266:1215": {
+      "key": "5f7a0e18e27277853fee489d5f7dd694beab1e19",
+      "name": "Property 1=Variant4",
+      "description": "",
+      "remote": false,
+      "componentSetId": "266:1202",
+      "documentationLinks": ""
+    },
+    "281:1103": {
+      "key": "8084b5e67e5906a1e066d2b22a37e0b617cbbebb",
+      "name": "Property 1=50%",
+      "description": "",
+      "remote": false,
+      "componentSetId": "281:1102",
+      "documentationLinks": ""
+    },
+    "281:1105": {
+      "key": "90dab38cf592bcc48fb15fec363a440a9f2fad3e",
+      "name": "Property 1=75%",
+      "description": "",
+      "remote": false,
+      "componentSetId": "281:1102",
+      "documentationLinks": ""
+    },
+    "281:1107": {
+      "key": "b7343050a50de3bb3112c9b8dbb1b977616c08d2",
+      "name": "Property 1=100%",
+      "description": "",
+      "remote": false,
+      "componentSetId": "281:1102",
+      "documentationLinks": ""
+    },
+    "323:1015": {
+      "key": "123bb7e748486180ce2aac14a03f514dac9bc9e5",
+      "name": "Style=Avatar",
+      "description": "",
+      "remote": true,
+      "componentSetId": "323:1014",
+      "documentationLinks": ""
+    },
+    "323:946": {
+      "key": "0144046c45e6b63512915020133a12d5759432cc",
+      "name": "Property 1=Default",
+      "description": "",
+      "remote": false,
+      "componentSetId": "323:947",
+      "documentationLinks": ""
+    },
+    "287:1059": {
+      "key": "a19f4c2bb5d130a0fd52ebff27ced5665f890903",
+      "name": "3D Avatars / 7",
+      "description": "A young adult with a dark skin tone, dark hair in dreadlocks sipping a blue drink from a yellow cup. The person is in front of a light pink backdrop and their eyes are closed. There are lightning bolts coming from the top of their head insinuating a brain freeze. She is wearing a bright green turtleneck with light green overalls on top.",
+      "remote": true,
+      "documentationLinks": ""
+    },
+    "323:948": {
+      "key": "4c8bca64520f0bade4b0462c522e3b636810f7b4",
+      "name": "Property 1=Variant2",
+      "description": "",
+      "remote": false,
+      "componentSetId": "323:947",
+      "documentationLinks": ""
+    },
+    "323:954": {
+      "key": "9284ff418bf6721a2fc4de3e39beee627698f627",
+      "name": "Property 1=Variant3",
+      "description": "",
+      "remote": false,
+      "componentSetId": "323:947",
+      "documentationLinks": ""
+    },
+    "323:960": {
+      "key": "df53e7273964754485728cea52a62255ca3ca23e",
+      "name": "Property 1=Variant4",
+      "description": "",
+      "remote": false,
+      "componentSetId": "323:947",
+      "documentationLinks": ""
+    }
+  },
+  "componentSets": {
+    "9:990": {
+      "key": "dbadeb94e48e68194b74fa9c6a78c48b2dfee64e",
+      "name": "dynamic background",
+      "description": "",
+      "documentationLinks": ""
+    },
+    "172:816": {
+      "key": "af72d4c919c659aab693c5712e6f890c5948c6d9",
+      "name": "Frame 13",
+      "description": "",
+      "documentationLinks": ""
+    },
+    "3:28": {
+      "key": "634cf0a8456f7c1ffbbe955d51cb89f245b51669",
+      "name": "ICON SET BAR",
+      "description": "",
+      "documentationLinks": ""
+    },
+    "4:636": {
+      "key": "714a49e2ecdf470d71046463100d8caa7df9f802",
+      "name": "Linear-indeterminate progress indicator",
+      "description": "Indeterminate indicators express an unspecified amount of wait time. They should be used when progress isn’t detectable, or if it’s not necessary to indicate how long an activity will take.\n\n\nUse the same configuration for all instances of a process (like loading)\nThey capture attention through motion\nOption to apply a wave to the active track for use case which would benefit from increased expressiveness",
+      "remote": true
+    },
+    "50:260": {
+      "key": "448f0503876527fb24d0e3ca95d2e927311ef6ea",
+      "name": "Light dynamic background",
+      "description": "",
+      "documentationLinks": ""
+    },
+    "187:1157": {
+      "key": "9969bc8c6e29cb401b067e6071e150b2bb47f13c",
+      "name": "3d dashboard cards",
+      "description": "",
+      "documentationLinks": ""
+    },
+    "150:864": {
+      "key": "d841201906c28ed49c97ad531a357a3be218a9d2",
+      "name": "Dashboard parameters",
+      "description": "",
+      "documentationLinks": ""
+    },
+    "150:877": {
+      "key": "f9eb51212939d543b1f247c138629d5c4309dfa6",
+      "name": "Frame 33",
+      "description": "",
+      "documentationLinks": ""
+    },
+    "239:1149": {
+      "key": "f16550778626f81a20b79dc8e9059446158283f0",
+      "name": "Drop Down Button",
+      "description": "",
+      "remote": true
+    },
+    "261:1113": {
+      "key": "81e88d4f6658c197e1e8b96fa7d6d4eb9e053b1b",
+      "name": "Frame 88",
+      "description": "",
+      "documentationLinks": ""
+    },
+    "261:927": {
+      "key": "f02ecba0a5b481205f3dfb34f966b42af813bd90",
+      "name": "Dropdown menu Approvals",
+      "description": "",
+      "documentationLinks": ""
+    },
+    "266:1202": {
+      "key": "16e9389af581c0fdbaf8db7ecb88f6f5bc4ed514",
+      "name": "Price",
+      "description": "",
+      "documentationLinks": ""
+    },
+    "266:984": {
+      "key": "561ef01d78ee35ec50f6381d0c973b7ff48bf6a9",
+      "name": "Chevron down",
+      "description": "Keywords: expand",
+      "remote": true
+    },
+    "266:1001": {
+      "key": "2e6a52178e1c710c7b3d75ed90c6da08a41b7ce2",
+      "name": "Explore Category",
+      "description": "",
+      "documentationLinks": ""
+    },
+    "281:1102": {
+      "key": "d542137b214d818ec86e48b702596954e25c3a13",
+      "name": "Glass Progress bar",
+      "description": "",
+      "documentationLinks": ""
+    },
+    "261:1074": {
+      "key": "b1a95617b3f856434e145d7a6ee8c359e6374beb",
+      "name": "button",
+      "description": "",
+      "documentationLinks": ""
+    },
+    "323:1014": {
+      "key": "3c69ab04554ae4a83ea3553aedbd6b1b72b2227d",
+      "name": "Generic avatar",
+      "description": "",
+      "remote": true
+    },
+    "323:947": {
+      "key": "d0213506286c56d1c2bff4bb284c69fa50bbd68c",
+      "name": "Nav bar",
+      "description": "",
+      "documentationLinks": ""
+    }
+  },
+  "schemaVersion": 0,
+  "styles": {
+    "120:706": {
+      "key": "a7788e6e250068d8b385890b7ff827644c40a131",
+      "name": "M3/sys/light/on-surface",
+      "styleType": "FILL",
+      "remote": true,
+      "description": ""
+    },
+    "239:1141": {
+      "key": "f7e0271bda45146625c1171d65fbe1952ac6436f",
+      "name": "Title2",
+      "styleType": "TEXT",
+      "remote": true,
+      "description": ""
+    },
+    "239:1142": {
+      "key": "9804729d83a1fc30f4aab03933cee6d3e1e4163e",
+      "name": "Title3",
+      "styleType": "TEXT",
+      "remote": true,
+      "description": ""
+    }
+  },
+  "name": "Website",
+  "lastModified": "2026-03-16T17:13:22Z",
+  "thumbnailUrl": "https://s3-alpha.figma.com/thumbnails/a7d9a448-10a6-4442-8f08-7713a75a54f9?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQ4GOSFWC3LO4T7JF%2F20260322%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260322T120000Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=c8792f9be32981de2228198df077affc7478ee11a9c0690396e9d4aedfadd09b",
+  "version": "2331601165592036702",
+  "role": "owner",
+  "editorType": "figma",
+  "linkAccess": "view"
+}

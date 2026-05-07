@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "652727081484",
+    "project_id": "arts-fellow",
+    "storage_bucket": "arts-fellow.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:652727081484:android:a0fd844eaa1149a4f82c29",
+        "android_client_info": {
+          "package_name": "com.artsfellow.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdPrijLCHdvmfQ8ETZOfyOZ1rfCiCV3TI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,1220 @@
+Initialized native services in: C:\Users\deepx\.gradle\native
+Initialized jansi services in: C:\Users\deepx\.gradle\native
+The client will now receive all logging from the daemon (pid: 28636). The daemon log file: C:\Users\deepx\.gradle\daemon\9.3.1\daemon-28636.out.log
+Starting 15th build in daemon [uptime: 2 hrs 35 mins 46.363 secs, performance: 99%, GC rate: 0.00/s, heap usage: 0% of 2 GiB]
+Using 16 worker leases.
+Operational build model parameters: {requiresToolingModels=false, parallelProjectExecution=false, configureOnDemand=false, configurationCache=false, configurationCacheParallelStore=false, configurationCacheParallelLoad=true, isolatedProjects=false, parallelProjectConfiguration=false, intermediateModelCache=false, parallelToolingApiActions=false, invalidateCoupledProjects=false, modelAsProjectDependency=false, resilientModelBuilding=false}
+Now considering [D:\Application\Antigravity data\ARTsFellow Android app] as hierarchies to watch
+Watching the file system is configured to be enabled if available
+File system watching is active
+Starting Build
+Resolved plugin [id: 'org.gradle.toolchains.foojay-resolver-convention', version: '1.0.0']
+Settings evaluated using settings file 'D:\Application\Antigravity data\ARTsFellow Android app\settings.gradle.kts'.
+Projects loaded. Root project using build file 'D:\Application\Antigravity data\ARTsFellow Android app\build.gradle.kts'.
+Included projects: [root project 'ARTsFellow', project ':app']
+
+> Configure project :
+Evaluating root project 'ARTsFellow' using build file 'D:\Application\Antigravity data\ARTsFellow Android app\build.gradle.kts'.
+Resolved plugin [id: 'com.android.application', version: '9.1.0', apply: false]
+Resolved plugin [id: 'org.jetbrains.kotlin.android', version: '2.2.10', apply: false]
+Resolved plugin [id: 'org.jetbrains.kotlin.plugin.compose', version: '2.2.10', apply: false]
+
+> Configure project :app
+Evaluating project ':app' using build file 'D:\Application\Antigravity data\ARTsFellow Android app\app\build.gradle.kts'.
+Caching disabled for Kotlin DSL script compilation (Project/TopLevel/stage1) because:
+  Build cache is disabled
+Resolved plugin [id: 'com.android.application']
+Resolved plugin [id: 'org.jetbrains.kotlin.android']
+Resolved plugin [id: 'org.jetbrains.kotlin.plugin.compose']
+WARNING: The option setting 'android.usesSdkInManifest.disallowed=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+WARNING: The option setting 'android.sdk.defaultTargetSdkToCompileSdkIfUnset=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+WARNING: The option setting 'android.enableAppCompileTimeRClass=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+WARNING: The option setting 'android.builtInKotlin=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+WARNING: The option setting 'android.newDsl=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+WARNING: The option setting 'android.r8.optimizedResourceShrinking=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+WARNING: The option setting 'android.defaults.buildfeatures.resvalues=true' is deprecated.
+The current default is 'false'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+Using default execution profile
+Build f76d24d1-36f6-4a96-baad-79323eeca6bf is started
+Using Kotlin Gradle Plugin gradle813 variant
+Caching disabled for Kotlin DSL script compilation (Project/TopLevel/stage2) because:
+  Build cache is disabled
+w: file:///D:/Application/Antigravity%20data/ARTsFellow%20Android%20app/app/build.gradle.kts:7:1: 'fun Project.android(configure: Action<BaseAppModuleExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.ApplicationExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+w: file:///D:/Application/Antigravity%20data/ARTsFellow%20Android%20app/app/build.gradle.kts:37:5: 'fun BaseAppModuleExtension.kotlinOptions(configure: Action<DeprecatedKotlinJvmOptions>): Unit' is deprecated. Please migrate to the compilerOptions DSL. More details are here: https://kotl.in/u1r8ln.
+w: file:///D:/Application/Antigravity%20data/ARTsFellow%20Android%20app/app/build.gradle.kts:38:9: 'var jvmTarget: String' is deprecated. Please migrate to the compilerOptions DSL. More details are here: https://kotl.in/u1r8ln.
+WARNING: The property android.dependency.excludeLibraryComponentsFromConstraints improves project import performance for very large projects. It should be enabled to improve performance.
+To suppress this warning, add android.generateSyncIssueWhenLibraryConstraintsAreEnabled=false to gradle.properties
+WARNING: The property android.dependency.excludeLibraryComponentsFromConstraints improves project import performance for very large projects. It should be enabled to improve performance.
+To suppress this warning, add android.generateSyncIssueWhenLibraryConstraintsAreEnabled=false to gradle.properties
+WARNING: The property android.dependency.excludeLibraryComponentsFromConstraints improves project import performance for very large projects. It should be enabled to improve performance.
+To suppress this warning, add android.generateSyncIssueWhenLibraryConstraintsAreEnabled=false to gradle.properties
+WARNING: The property android.dependency.excludeLibraryComponentsFromConstraints improves project import performance for very large projects. It should be enabled to improve performance.
+To suppress this warning, add android.generateSyncIssueWhenLibraryConstraintsAreEnabled=false to gradle.properties
+Detected Android Gradle Plugin compose compiler configuration
+Detected Android Gradle Plugin compose compiler configuration
+Detected Android Gradle Plugin compose compiler configuration
+Detected Android Gradle Plugin compose compiler configuration
+All projects evaluated.
+Task name matched 'assembleDebug'
+Selected primary task 'assembleDebug' from project :
+Adding -Xuse-inline-scopes-numbers Kotlin compiler flag for task :app:compileDebugKotlin
+Tasks to be executed: [task ':app:preBuild', task ':app:preDebugBuild', task ':app:mergeDebugNativeDebugMetadata', task ':app:checkKotlinGradlePluginConfigurationErrors', task ':app:checkDebugAarMetadata', task ':app:generateDebugResValues', task ':app:mapDebugSourceSetPaths', task ':app:processDebugNavigationResources', task ':app:compileDebugNavigationResources', task ':app:generateDebugResources', task ':app:mergeDebugResources', task ':app:packageDebugResources', task ':app:parseDebugLocalResources', task ':app:createDebugCompatibleScreenManifests', task ':app:extractDeepLinksDebug', task ':app:processDebugMainManifest', task ':app:processDebugManifest', task ':app:processDebugManifestForPackage', task ':app:processDebugResources', task ':app:compileDebugKotlin', task ':app:javaPreCompileDebug', task ':app:compileDebugJavaWithJavac', task ':app:generateDebugAssets', task ':app:mergeDebugAssets', task ':app:compressDebugAssets', task ':app:desugarDebugFileDependencies', task ':app:dexBuilderDebug', task ':app:mergeDebugGlobalSynthetics', task ':app:processDebugJavaRes', task ':app:mergeDebugJavaResource', task ':app:checkDebugDuplicateClasses', task ':app:mergeExtDexDebug', task ':app:mergeLibDexDebug', task ':app:mergeProjectDexDebug', task ':app:mergeDebugJniLibFolders', task ':app:mergeDebugNativeLibs', task ':app:stripDebugDebugSymbols', task ':app:validateSigningDebug', task ':app:writeDebugAppMetadata', task ':app:writeDebugSigningConfigVersions', task ':app:packageDebug', task ':app:createDebugApkListingFileRedirect', task ':app:assembleDebug']
+Tasks that were excluded: []
+Resolve mutations for :app:preBuild (Thread[#2030,Execution worker,5,main]) started.
+:app:preBuild (Thread[#2030,Execution worker,5,main]) started.
+
+> Task :app:preBuild UP-TO-DATE
+Skipping task ':app:preBuild' as it has no actions.
+Resolve mutations for :app:preDebugBuild (Thread[#2030,Execution worker,5,main]) started.
+:app:preDebugBuild (Thread[#2042,Execution worker Thread 13,5,main]) started.
+
+> Task :app:preDebugBuild UP-TO-DATE
+Skipping task ':app:preDebugBuild' as it has no actions.
+Resolve mutations for :app:mergeDebugNativeDebugMetadata (Thread[#2042,Execution worker Thread 13,5,main]) started.
+:app:mergeDebugNativeDebugMetadata (Thread[#2042,Execution worker Thread 13,5,main]) started.
+
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+Skipping task ':app:mergeDebugNativeDebugMetadata' as it has no source files and no previous output files.
+Resolve mutations for :app:checkKotlinGradlePluginConfigurationErrors (Thread[#2042,Execution worker Thread 13,5,main]) started.
+:app:checkKotlinGradlePluginConfigurationErrors (Thread[#2036,Execution worker Thread 7,5,main]) started.
+
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+Skipping task ':app:checkKotlinGradlePluginConfigurationErrors' as task onlyIf 'errorDiagnostics are present' is false.
+Resolve mutations for :app:checkDebugAarMetadata (Thread[#2036,Execution worker Thread 7,5,main]) started.
+:app:checkDebugAarMetadata (Thread[#2036,Execution worker Thread 7,5,main]) started.
+
+> Task :app:checkDebugAarMetadata
+Downloading https://dl.google.com/dl/android/maven2/androidx/compose/material/material-icons-extended/1.6.1/material-icons-extended-1.6.1.pom to C:\Users\deepx\.gradle\.tmp\gradle_download3038779184528248554bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/compose/material/material-icons-extended/1.6.1/material-icons-extended-1.6.1.module to C:\Users\deepx\.gradle\.tmp\gradle_download2958613609798173398bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/compose/material/material-icons-extended-android/1.6.1/material-icons-extended-android-1.6.1.pom to C:\Users\deepx\.gradle\.tmp\gradle_download14622296460147959546bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/compose/material/material-icons-extended-android/1.6.1/material-icons-extended-android-1.6.1.module to C:\Users\deepx\.gradle\.tmp\gradle_download8834601232592730616bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/compose/material/material-icons-extended-android/1.6.1/material-icons-extended-android-1.6.1.aar to C:\Users\deepx\.gradle\.tmp\gradle_download2299216012759660573bin
+Caching disabled for ExtractAarTransform: C:\Users\deepx\.gradle\caches\modules-2\files-2.1\androidx.compose.material\material-icons-extended-android\1.6.1\9fe4638e14538df86c783aee75f0b827da037bbb\material-icons-extended-release.aar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: C:\Users\deepx\.gradle\caches\9.3.1\transforms\6abc9f17b936e9e449e999593f85b3ba\workspace\transformed\material-icons-extended-release because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for task ':app:checkDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':app:checkDebugAarMetadata' is not up-to-date because:
+  Input property 'aarMetadataFiles' file C:\Users\deepx\.gradle\caches\9.3.1\transforms\6efec2ef89ca0b8e2432d6f38fd69655\workspace\transformed\annotation-experimental-1.4.0\META-INF\com\android\build\gradle\aar-metadata.properties has been added.
+
+Resolve mutations for :app:generateDebugResValues (Thread[#2042,Execution worker Thread 13,5,main]) started.
+:app:generateDebugResValues (Thread[#2042,Execution worker Thread 13,5,main]) started.
+
+> Task :app:generateDebugResValues UP-TO-DATE
+Caching disabled for task ':app:generateDebugResValues' because:
+  Build cache is disabled
+Skipping task ':app:generateDebugResValues' as it is up-to-date.
+Resolve mutations for :app:mapDebugSourceSetPaths (Thread[#2042,Execution worker Thread 13,5,main]) started.
+:app:mapDebugSourceSetPaths (Thread[#2037,Execution worker Thread 8,5,main]) started.
+
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+Caching disabled for task ':app:mapDebugSourceSetPaths' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:mapDebugSourceSetPaths' as it is up-to-date.
+Resolve mutations for :app:processDebugNavigationResources (Thread[#2037,Execution worker Thread 8,5,main]) started.
+:app:processDebugNavigationResources (Thread[#2037,Execution worker Thread 8,5,main]) started.
+
+> Task :app:processDebugNavigationResources UP-TO-DATE
+Caching disabled for ExtractNavigationXmlTransform: C:\Users\deepx\.gradle\caches\9.3.1\transforms\6abc9f17b936e9e449e999593f85b3ba\workspace\transformed\material-icons-extended-release because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for task ':app:processDebugNavigationResources' because:
+  Build cache is disabled
+Skipping task ':app:processDebugNavigationResources' as it is up-to-date.
+Resolve mutations for :app:compileDebugNavigationResources (Thread[#2037,Execution worker Thread 8,5,main]) started.
+:app:compileDebugNavigationResources (Thread[#2037,Execution worker Thread 8,5,main]) started.
+
+> Task :app:compileDebugNavigationResources UP-TO-DATE
+Caching disabled for task ':app:compileDebugNavigationResources' because:
+  Build cache is disabled
+Skipping task ':app:compileDebugNavigationResources' as it is up-to-date.
+Resolve mutations for :app:generateDebugResources (Thread[#2037,Execution worker Thread 8,5,main]) started.
+:app:generateDebugResources (Thread[#2037,Execution worker Thread 8,5,main]) started.
+
+> Task :app:generateDebugResources UP-TO-DATE
+Caching disabled for task ':app:generateDebugResources' because:
+  Build cache is disabled
+Skipping task ':app:generateDebugResources' as it is up-to-date.
+Resolve mutations for :app:mergeDebugResources (Thread[#2037,Execution worker Thread 8,5,main]) started.
+:app:mergeDebugResources (Thread[#2037,Execution worker Thread 8,5,main]) started.
+Resolve mutations for :app:packageDebugResources (Thread[#2036,Execution worker Thread 7,5,main]) started.
+:app:packageDebugResources (Thread[#2036,Execution worker Thread 7,5,main]) started.
+
+> Task :app:packageDebugResources UP-TO-DATE
+Caching disabled for task ':app:packageDebugResources' because:
+  Build cache is disabled
+Skipping task ':app:packageDebugResources' as it is up-to-date.
+Resolve mutations for :app:parseDebugLocalResources (Thread[#2036,Execution worker Thread 7,5,main]) started.
+:app:parseDebugLocalResources (Thread[#2036,Execution worker Thread 7,5,main]) started.
+
+> Task :app:parseDebugLocalResources UP-TO-DATE
+Caching disabled for task ':app:parseDebugLocalResources' because:
+  Build cache is disabled
+Skipping task ':app:parseDebugLocalResources' as it is up-to-date.
+Resolve mutations for :app:createDebugCompatibleScreenManifests (Thread[#2036,Execution worker Thread 7,5,main]) started.
+:app:createDebugCompatibleScreenManifests (Thread[#2036,Execution worker Thread 7,5,main]) started.
+
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+Caching disabled for task ':app:createDebugCompatibleScreenManifests' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:createDebugCompatibleScreenManifests' as it is up-to-date.
+Resolve mutations for :app:extractDeepLinksDebug (Thread[#2036,Execution worker Thread 7,5,main]) started.
+:app:extractDeepLinksDebug (Thread[#2036,Execution worker Thread 7,5,main]) started.
+
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+Caching disabled for task ':app:extractDeepLinksDebug' because:
+  Build cache is disabled
+Skipping task ':app:extractDeepLinksDebug' as it is up-to-date.
+Resolve mutations for :app:processDebugMainManifest (Thread[#2036,Execution worker Thread 7,5,main]) started.
+:app:processDebugMainManifest (Thread[#2036,Execution worker Thread 7,5,main]) started.
+
+> Task :app:processDebugMainManifest
+Caching disabled for AarTransform: C:\Users\deepx\.gradle\caches\9.3.1\transforms\6abc9f17b936e9e449e999593f85b3ba\workspace\transformed\material-icons-extended-release because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: C:\Users\deepx\.gradle\caches\9.3.1\transforms\6abc9f17b936e9e449e999593f85b3ba\workspace\transformed\material-icons-extended-release because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for task ':app:processDebugMainManifest' because:
+  Build cache is disabled
+Task ':app:processDebugMainManifest' is not up-to-date because:
+  Input property 'manifests' file C:\Users\deepx\.gradle\caches\9.3.1\transforms\6abc9f17b936e9e449e999593f85b3ba\workspace\transformed\material-icons-extended-release\AndroidManifest.xml has been added.
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\1d779823c2f5d3b786b9884ddb6a268e\workspace\transformed\navigation-common-2.7.7\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\c9448486fde1df952519de865b93693a\workspace\transformed\navigation-runtime-2.7.7\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\ae8c01303264fbd77d52cb43869887fd\workspace\transformed\navigation-common-ktx-2.7.7\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\f233b5b358ad706f9968c0af4731f1fd\workspace\transformed\navigation-runtime-ktx-2.7.7\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\b0bb4bc5209dd36abed6e61340e7cacf\workspace\transformed\navigation-compose-2.7.7\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\f150a9ee9a963e56e654251fcdff9c73\workspace\transformed\material3-release\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\d44d83c758d1eedea4fcd31b479570fb\workspace\transformed\coil-compose-2.6.0\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\95a70ec4135ff9f72b05599bac1ba8b7\workspace\transformed\coil-compose-base-2.6.0\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\a9d219465c6ba697bd7fd4e7fce1932a\workspace\transformed\material-release\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\a47b016cec1606a0eb214dea1d1c83d6\workspace\transformed\material-icons-core-release\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\6abc9f17b936e9e449e999593f85b3ba\workspace\transformed\material-icons-extended-release\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\a8d7f8bfb39a395e5d5c6b0d07b28c44\workspace\transformed\material-ripple-release\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\ce6747b29010b2d9d689c4ca5e0e7bc8\workspace\transformed\animation-core-release\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\ec0dfa7f17331e3001d6fd41825021f4\workspace\transformed\animation-release\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\7dbb504ed05e8b8ebce0f6c9444a84b1\workspace\transformed\foundation-layout-release\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\8a81978f94f0712522f20e68e056a494\workspace\transformed\foundation-release\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\86cba68ccb31d90d4a0dc4811e9a2db0\workspace\transformed\ui-tooling-data-release\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\540803198126b5cd8b3031422df48b2f\workspace\transformed\ui-unit-release\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\a206abc1dd1fa69750f4b02ebffecdb5\workspace\transformed\ui-geometry-release\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\60c3a3f97b684a5f538ec292ac76307c\workspace\transformed\ui-util-release\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\720d3736e46e03bb6944259d26046338\workspace\transformed\ui-tooling-preview-release\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\ed12b2404d5b69cf6b1b8eea4785bd8e\workspace\transformed\ui-graphics-release\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\f434b071164f1e932f0a2cd4734da36d\workspace\transformed\ui-text-release\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\c2677622b6a6c7a71f8122fa6b621ee0\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\0413b59a0a5aac163bcd2e31284f3fd3\workspace\transformed\lifecycle-process-2.7.0\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\009cbed2393c2c815ccd365dc1aac575\workspace\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\3570108fdf0fd61c9373513092b8b3a6\workspace\transformed\lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\ba59c93df6743d9ee72bfe2182e01da2\workspace\transformed\lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\ed9bbd4a153b475d99235d73d4fe05af\workspace\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\131d403c83af6c309f96f5db98aa069a\workspace\transformed\savedstate-1.2.1\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\cc5853db9d54e98add75d8cc186c8091\workspace\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\c6800c7b246661966d42121f9057dd7a\workspace\transformed\coil-2.6.0\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\c118e48866f9f526fa33e8bf164e60c0\workspace\transformed\coil-base-2.6.0\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\9005dbccce8a1662c324879429917fcf\workspace\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\16b70ec655563907ecf7dc14bc183144\workspace\transformed\lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\710b96b1e17ed58229c0dfcf60a34c3b\workspace\transformed\lifecycle-viewmodel-compose-2.7.0\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\75e9f95ff9d05be7222d77e4d05fd589\workspace\transformed\accompanist-drawablepainter-0.32.0\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\4ed85ce921c34b93e2c97414b10c44be\workspace\transformed\ui-release\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\fb25f57cde98533006c5eae1ae84ae27\workspace\transformed\ui-test-manifest-1.6.1\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\04b9c5453ac3c07a6520f7be5a3ebcd9\workspace\transformed\ui-tooling-release\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\12e0d2a317a01007ccd387105773d714\workspace\transformed\activity-compose-1.8.2\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\0e2a8a20a505cb2e9d2ba6a0a551c889\workspace\transformed\activity-ktx-1.8.2\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\ae68138db6c985920988ed5e4874c8ab\workspace\transformed\activity-1.8.2\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\b31661d5fc1bcfc15c1478c36ee938af\workspace\transformed\autofill-1.0.0\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\5281094eb8ce7b6171e2803bad5be02a\workspace\transformed\appcompat-resources-1.6.1\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\a16e9d4e095ed85b54d36ff8a6eb6020\workspace\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\52fa7a80d76ed5afc2b9b99cd8e66db2\workspace\transformed\vectordrawable-1.1.0\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\1800fa76c6ff8aa7a890fe3504cf316d\workspace\transformed\core-1.12.0\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\955b095debf537f8b36d862f282ad852\workspace\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\350c45e1197d5b87c954619a06c2340e\workspace\transformed\core-ktx-1.12.0\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\e14e6e48f66c38ba07a14f53e41c9044\workspace\transformed\runtime-saveable-release\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\fbaa607ff5e4ff7e9066c6c712b2ec5e\workspace\transformed\runtime-release\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\6efec2ef89ca0b8e2432d6f38fd69655\workspace\transformed\annotation-experimental-1.4.0\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\d28537d9a9541ac285f8f58fb7b89f5b\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\72be9973c225529a4e8ad6b21d17dc7c\workspace\transformed\interpolator-1.0.0\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\af74bf9577372eba9fa6e7a964260f55\workspace\transformed\core-runtime-2.2.0\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\10031bd9c674a20abb035cc7ecef6f26\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\2efd75e5c33fe9a1875f9cb91f139b48\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\2c5462091fd9c7a78c3b4d7efbd15a56\workspace\transformed\tracing-1.0.0\AndroidManifest.xml
+Loading library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\e005b341cc31a3b0835486e42bd408d5\workspace\transformed\exifinterface-1.3.7\AndroidManifest.xml
+Merging main manifest D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\AndroidManifest.xml
+
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\1d779823c2f5d3b786b9884ddb6a268e\workspace\transformed\navigation-common-2.7.7\AndroidManifest.xml
+Merging manifest with lower [androidx.navigation:navigation-common:2.7.7] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.navigation:navigation-common:2.7.7] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\c9448486fde1df952519de865b93693a\workspace\transformed\navigation-runtime-2.7.7\AndroidManifest.xml
+Merging manifest with lower [androidx.navigation:navigation-runtime:2.7.7] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.navigation:navigation-runtime:2.7.7] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\ae8c01303264fbd77d52cb43869887fd\workspace\transformed\navigation-common-ktx-2.7.7\AndroidManifest.xml
+Merging manifest with lower [androidx.navigation:navigation-common-ktx:2.7.7] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.navigation:navigation-common-ktx:2.7.7] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\f233b5b358ad706f9968c0af4731f1fd\workspace\transformed\navigation-runtime-ktx-2.7.7\AndroidManifest.xml
+Merging manifest with lower [androidx.navigation:navigation-runtime-ktx:2.7.7] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.navigation:navigation-runtime-ktx:2.7.7] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\b0bb4bc5209dd36abed6e61340e7cacf\workspace\transformed\navigation-compose-2.7.7\AndroidManifest.xml
+Merging manifest with lower [androidx.navigation:navigation-compose:2.7.7] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.navigation:navigation-compose:2.7.7] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\f150a9ee9a963e56e654251fcdff9c73\workspace\transformed\material3-release\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.material3:material3-android:1.2.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.material3:material3-android:1.2.0] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\d44d83c758d1eedea4fcd31b479570fb\workspace\transformed\coil-compose-2.6.0\AndroidManifest.xml
+Merging manifest with lower [io.coil-kt:coil-compose:2.6.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [io.coil-kt:coil-compose:2.6.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\95a70ec4135ff9f72b05599bac1ba8b7\workspace\transformed\coil-compose-base-2.6.0\AndroidManifest.xml
+Merging manifest with lower [io.coil-kt:coil-compose-base:2.6.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [io.coil-kt:coil-compose-base:2.6.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\a9d219465c6ba697bd7fd4e7fce1932a\workspace\transformed\material-release\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.material:material-android:1.6.1] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.material:material-android:1.6.1] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\a47b016cec1606a0eb214dea1d1c83d6\workspace\transformed\material-icons-core-release\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.material:material-icons-core-android:1.6.1] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.material:material-icons-core-android:1.6.1] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\6abc9f17b936e9e449e999593f85b3ba\workspace\transformed\material-icons-extended-release\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.material:material-icons-extended-android:1.6.1] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.material:material-icons-extended-android:1.6.1] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\a8d7f8bfb39a395e5d5c6b0d07b28c44\workspace\transformed\material-ripple-release\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.material:material-ripple-android:1.6.1] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.material:material-ripple-android:1.6.1] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\ce6747b29010b2d9d689c4ca5e0e7bc8\workspace\transformed\animation-core-release\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.animation:animation-core-android:1.6.1] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.animation:animation-core-android:1.6.1] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\ec0dfa7f17331e3001d6fd41825021f4\workspace\transformed\animation-release\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.animation:animation-android:1.6.1] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.animation:animation-android:1.6.1] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\7dbb504ed05e8b8ebce0f6c9444a84b1\workspace\transformed\foundation-layout-release\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.foundation:foundation-layout-android:1.6.1] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.foundation:foundation-layout-android:1.6.1] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\8a81978f94f0712522f20e68e056a494\workspace\transformed\foundation-release\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.foundation:foundation-android:1.6.1] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.foundation:foundation-android:1.6.1] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\86cba68ccb31d90d4a0dc4811e9a2db0\workspace\transformed\ui-tooling-data-release\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.ui:ui-tooling-data-android:1.6.1] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.ui:ui-tooling-data-android:1.6.1] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\540803198126b5cd8b3031422df48b2f\workspace\transformed\ui-unit-release\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.ui:ui-unit-android:1.6.1] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.ui:ui-unit-android:1.6.1] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\a206abc1dd1fa69750f4b02ebffecdb5\workspace\transformed\ui-geometry-release\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.ui:ui-geometry-android:1.6.1] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.ui:ui-geometry-android:1.6.1] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\60c3a3f97b684a5f538ec292ac76307c\workspace\transformed\ui-util-release\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.ui:ui-util-android:1.6.1] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.ui:ui-util-android:1.6.1] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\720d3736e46e03bb6944259d26046338\workspace\transformed\ui-tooling-preview-release\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.ui:ui-tooling-preview-android:1.6.1] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.ui:ui-tooling-preview-android:1.6.1] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\ed12b2404d5b69cf6b1b8eea4785bd8e\workspace\transformed\ui-graphics-release\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.ui:ui-graphics-android:1.6.1] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.ui:ui-graphics-android:1.6.1] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\f434b071164f1e932f0a2cd4734da36d\workspace\transformed\ui-text-release\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.ui:ui-text-android:1.6.1] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.ui:ui-text-android:1.6.1] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\c2677622b6a6c7a71f8122fa6b621ee0\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml
+Merging manifest with lower [androidx.emoji2:emoji2:1.3.0] AndroidManifest.xml:17:1-35:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.emoji2:emoji2:1.3.0] AndroidManifest.xml:21:5-44
+application defined in both files...
+Merging application with lower [androidx.emoji2:emoji2:1.3.0] AndroidManifest.xml:23:5-33:19
+Adopted [provider: null]
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\0413b59a0a5aac163bcd2e31284f3fd3\workspace\transformed\lifecycle-process-2.7.0\AndroidManifest.xml
+Merging manifest with lower [androidx.lifecycle:lifecycle-process:2.7.0] AndroidManifest.xml:17:1-35:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.lifecycle:lifecycle-process:2.7.0] AndroidManifest.xml:21:5-44
+application defined in both files...
+Merging application with lower [androidx.lifecycle:lifecycle-process:2.7.0] AndroidManifest.xml:23:5-33:19
+provider#androidx.startup.InitializationProvider defined in both files...
+Merging provider#androidx.startup.InitializationProvider with lower [androidx.lifecycle:lifecycle-process:2.7.0] AndroidManifest.xml:24:9-32:20
+Adopted [meta-data: null]
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\009cbed2393c2c815ccd365dc1aac575\workspace\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml
+Merging manifest with lower [androidx.lifecycle:lifecycle-livedata-core:2.7.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.lifecycle:lifecycle-livedata-core:2.7.0] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\3570108fdf0fd61c9373513092b8b3a6\workspace\transformed\lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml
+Merging manifest with lower [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\ba59c93df6743d9ee72bfe2182e01da2\workspace\transformed\lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml
+Merging manifest with lower [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\ed9bbd4a153b475d99235d73d4fe05af\workspace\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml
+Merging manifest with lower [androidx.savedstate:savedstate-ktx:1.2.1] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.savedstate:savedstate-ktx:1.2.1] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\131d403c83af6c309f96f5db98aa069a\workspace\transformed\savedstate-1.2.1\AndroidManifest.xml
+Merging manifest with lower [androidx.savedstate:savedstate:1.2.1] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.savedstate:savedstate:1.2.1] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\cc5853db9d54e98add75d8cc186c8091\workspace\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml
+Merging manifest with lower [androidx.lifecycle:lifecycle-viewmodel:2.7.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.lifecycle:lifecycle-viewmodel:2.7.0] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\c6800c7b246661966d42121f9057dd7a\workspace\transformed\coil-2.6.0\AndroidManifest.xml
+Merging manifest with lower [io.coil-kt:coil:2.6.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [io.coil-kt:coil:2.6.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\c118e48866f9f526fa33e8bf164e60c0\workspace\transformed\coil-base-2.6.0\AndroidManifest.xml
+Merging manifest with lower [io.coil-kt:coil-base:2.6.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [io.coil-kt:coil-base:2.6.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\9005dbccce8a1662c324879429917fcf\workspace\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml
+Merging manifest with lower [androidx.lifecycle:lifecycle-runtime:2.7.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.lifecycle:lifecycle-runtime:2.7.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\16b70ec655563907ecf7dc14bc183144\workspace\transformed\lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml
+Merging manifest with lower [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\710b96b1e17ed58229c0dfcf60a34c3b\workspace\transformed\lifecycle-viewmodel-compose-2.7.0\AndroidManifest.xml
+Merging manifest with lower [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\75e9f95ff9d05be7222d77e4d05fd589\workspace\transformed\accompanist-drawablepainter-0.32.0\AndroidManifest.xml
+Merging manifest with lower [com.google.accompanist:accompanist-drawablepainter:0.32.0] AndroidManifest.xml:17:1-23:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [com.google.accompanist:accompanist-drawablepainter:0.32.0] AndroidManifest.xml:21:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\4ed85ce921c34b93e2c97414b10c44be\workspace\transformed\ui-release\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.ui:ui-android:1.6.1] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.ui:ui-android:1.6.1] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\fb25f57cde98533006c5eae1ae84ae27\workspace\transformed\ui-test-manifest-1.6.1\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.ui:ui-test-manifest:1.6.1] AndroidManifest.xml:17:1-28:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.ui:ui-test-manifest:1.6.1] AndroidManifest.xml:20:5-44
+application defined in both files...
+Merging application with lower [androidx.compose.ui:ui-test-manifest:1.6.1] AndroidManifest.xml:22:5-26:19
+Adopted [activity: null]
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\04b9c5453ac3c07a6520f7be5a3ebcd9\workspace\transformed\ui-tooling-release\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.ui:ui-tooling-android:1.6.1] AndroidManifest.xml:17:1-28:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.ui:ui-tooling-android:1.6.1] AndroidManifest.xml:20:5-44
+application defined in both files...
+Merging application with lower [androidx.compose.ui:ui-tooling-android:1.6.1] AndroidManifest.xml:22:5-26:19
+Adopted [activity: null]
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\12e0d2a317a01007ccd387105773d714\workspace\transformed\activity-compose-1.8.2\AndroidManifest.xml
+Merging manifest with lower [androidx.activity:activity-compose:1.8.2] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.activity:activity-compose:1.8.2] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\0e2a8a20a505cb2e9d2ba6a0a551c889\workspace\transformed\activity-ktx-1.8.2\AndroidManifest.xml
+Merging manifest with lower [androidx.activity:activity-ktx:1.8.2] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.activity:activity-ktx:1.8.2] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\ae68138db6c985920988ed5e4874c8ab\workspace\transformed\activity-1.8.2\AndroidManifest.xml
+Merging manifest with lower [androidx.activity:activity:1.8.2] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.activity:activity:1.8.2] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\b31661d5fc1bcfc15c1478c36ee938af\workspace\transformed\autofill-1.0.0\AndroidManifest.xml
+Merging manifest with lower [androidx.autofill:autofill:1.0.0] AndroidManifest.xml:17:1-24:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.autofill:autofill:1.0.0] AndroidManifest.xml:20:5-22:41
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\5281094eb8ce7b6171e2803bad5be02a\workspace\transformed\appcompat-resources-1.6.1\AndroidManifest.xml
+Merging manifest with lower [androidx.appcompat:appcompat-resources:1.6.1] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.appcompat:appcompat-resources:1.6.1] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\a16e9d4e095ed85b54d36ff8a6eb6020\workspace\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml
+Merging manifest with lower [androidx.vectordrawable:vectordrawable-animated:1.1.0] AndroidManifest.xml:17:1-24:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.vectordrawable:vectordrawable-animated:1.1.0] AndroidManifest.xml:20:5-22:41
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\52fa7a80d76ed5afc2b9b99cd8e66db2\workspace\transformed\vectordrawable-1.1.0\AndroidManifest.xml
+Merging manifest with lower [androidx.vectordrawable:vectordrawable:1.1.0] AndroidManifest.xml:17:1-24:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.vectordrawable:vectordrawable:1.1.0] AndroidManifest.xml:20:5-22:41
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\1800fa76c6ff8aa7a890fe3504cf316d\workspace\transformed\core-1.12.0\AndroidManifest.xml
+Merging manifest with lower [androidx.core:core:1.12.0] AndroidManifest.xml:17:1-30:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.core:core:1.12.0] AndroidManifest.xml:20:5-44
+Adopted [permission: null]
+Adopted [uses-permission: null]
+application defined in both files...
+Merging application with lower [androidx.core:core:1.12.0] AndroidManifest.xml:28:5-89
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\955b095debf537f8b36d862f282ad852\workspace\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml
+Merging manifest with lower [androidx.customview:customview-poolingcontainer:1.0.0] AndroidManifest.xml:17:1-23:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.customview:customview-poolingcontainer:1.0.0] AndroidManifest.xml:20:5-21:38
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\350c45e1197d5b87c954619a06c2340e\workspace\transformed\core-ktx-1.12.0\AndroidManifest.xml
+Merging manifest with lower [androidx.core:core-ktx:1.12.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.core:core-ktx:1.12.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\e14e6e48f66c38ba07a14f53e41c9044\workspace\transformed\runtime-saveable-release\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.runtime:runtime-saveable-android:1.6.1] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.runtime:runtime-saveable-android:1.6.1] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\fbaa607ff5e4ff7e9066c6c712b2ec5e\workspace\transformed\runtime-release\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.runtime:runtime-android:1.6.1] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.runtime:runtime-android:1.6.1] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\6efec2ef89ca0b8e2432d6f38fd69655\workspace\transformed\annotation-experimental-1.4.0\AndroidManifest.xml
+Merging manifest with lower [androidx.annotation:annotation-experimental:1.4.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.annotation:annotation-experimental:1.4.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\d28537d9a9541ac285f8f58fb7b89f5b\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml
+Merging manifest with lower [androidx.versionedparcelable:versionedparcelable:1.1.1] AndroidManifest.xml:17:1-27:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.versionedparcelable:versionedparcelable:1.1.1] AndroidManifest.xml:20:5-22:41
+application defined in both files...
+Merging application with lower [androidx.versionedparcelable:versionedparcelable:1.1.1] AndroidManifest.xml:24:5-25:19
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\72be9973c225529a4e8ad6b21d17dc7c\workspace\transformed\interpolator-1.0.0\AndroidManifest.xml
+Merging manifest with lower [androidx.interpolator:interpolator:1.0.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.interpolator:interpolator:1.0.0] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\af74bf9577372eba9fa6e7a964260f55\workspace\transformed\core-runtime-2.2.0\AndroidManifest.xml
+Merging manifest with lower [androidx.arch.core:core-runtime:2.2.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.arch.core:core-runtime:2.2.0] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\10031bd9c674a20abb035cc7ecef6f26\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml
+Merging manifest with lower [androidx.profileinstaller:profileinstaller:1.3.1] AndroidManifest.xml:17:1-55:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.profileinstaller:profileinstaller:1.3.1] AndroidManifest.xml:21:5-44
+application defined in both files...
+Merging application with lower [androidx.profileinstaller:profileinstaller:1.3.1] AndroidManifest.xml:23:5-53:19
+provider#androidx.startup.InitializationProvider defined in both files...
+Merging provider#androidx.startup.InitializationProvider with lower [androidx.profileinstaller:profileinstaller:1.3.1] AndroidManifest.xml:24:9-32:20
+Adopted [meta-data: null]
+Adopted [receiver: null]
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\2efd75e5c33fe9a1875f9cb91f139b48\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml
+Merging manifest with lower [androidx.startup:startup-runtime:1.1.1] AndroidManifest.xml:17:1-33:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.startup:startup-runtime:1.1.1] AndroidManifest.xml:21:5-23:41
+application defined in both files...
+Merging application with lower [androidx.startup:startup-runtime:1.1.1] AndroidManifest.xml:25:5-31:19
+provider#androidx.startup.InitializationProvider defined in both files...
+Merging provider#androidx.startup.InitializationProvider with lower [androidx.startup:startup-runtime:1.1.1] AndroidManifest.xml:26:9-30:34
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\2c5462091fd9c7a78c3b4d7efbd15a56\workspace\transformed\tracing-1.0.0\AndroidManifest.xml
+Merging manifest with lower [androidx.tracing:tracing:1.0.0] AndroidManifest.xml:17:1-24:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.tracing:tracing:1.0.0] AndroidManifest.xml:20:5-22:41
+Merging library manifest C:\Users\deepx\.gradle\caches\9.3.1\transforms\e005b341cc31a3b0835486e42bd408d5\workspace\transformed\exifinterface-1.3.7\AndroidManifest.xml
+Merging manifest with lower [androidx.exifinterface:exifinterface:1.3.7] AndroidManifest.xml:17:1-24:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.exifinterface:exifinterface:1.3.7] AndroidManifest.xml:20:5-22:41
+Merging result: SUCCESS
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.artsfellow.app"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+7-->INJECTED
+8        android:minSdkVersion="24"
+8-->INJECTED
+9        android:targetSdkVersion="34" />
+9-->INJECTED
+10
+11    <permission
+11-->[androidx.core:core:1.12.0] C:\Users\deepx\.gradle\caches\9.3.1\transforms\1800fa76c6ff8aa7a890fe3504cf316d\workspace\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+12        android:name="com.artsfellow.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+12-->[androidx.core:core:1.12.0] C:\Users\deepx\.gradle\caches\9.3.1\transforms\1800fa76c6ff8aa7a890fe3504cf316d\workspace\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+13        android:protectionLevel="signature" />
+13-->[androidx.core:core:1.12.0] C:\Users\deepx\.gradle\caches\9.3.1\transforms\1800fa76c6ff8aa7a890fe3504cf316d\workspace\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+14
+15    <uses-permission android:name="com.artsfellow.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+15-->[androidx.core:core:1.12.0] C:\Users\deepx\.gradle\caches\9.3.1\transforms\1800fa76c6ff8aa7a890fe3504cf316d\workspace\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+15-->[androidx.core:core:1.12.0] C:\Users\deepx\.gradle\caches\9.3.1\transforms\1800fa76c6ff8aa7a890fe3504cf316d\workspace\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+16
+17    <application
+17-->D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\AndroidManifest.xml:4:5-19:19
+18        android:allowBackup="true"
+18-->D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\AndroidManifest.xml:5:9-35
+19        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+19-->[androidx.core:core:1.12.0] C:\Users\deepx\.gradle\caches\9.3.1\transforms\1800fa76c6ff8aa7a890fe3504cf316d\workspace\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+20        android:debuggable="true"
+21        android:extractNativeLibs="false"
+21-->INJECTED
+22        android:label="@string/app_name"
+22-->D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\AndroidManifest.xml:6:9-41
+23        android:supportsRtl="true"
+23-->D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\AndroidManifest.xml:7:9-35
+24        android:theme="@style/Theme.ARTsFellow" >
+24-->D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\AndroidManifest.xml:8:9-48
+25        <activity
+25-->D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\AndroidManifest.xml:9:9-18:20
+26            android:name="com.artsfellow.app.MainActivity"
+26-->D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\AndroidManifest.xml:10:13-41
+27            android:exported="true"
+27-->D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\AndroidManifest.xml:11:13-36
+28            android:theme="@style/Theme.ARTsFellow" >
+28-->D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\AndroidManifest.xml:12:13-52
+29            <intent-filter>
+29-->D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\AndroidManifest.xml:13:13-17:29
+30                <action android:name="android.intent.action.MAIN" />
+30-->D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\AndroidManifest.xml:14:17-69
+30-->D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\AndroidManifest.xml:14:25-66
+31
+32                <category android:name="android.intent.category.LAUNCHER" />
+32-->D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\AndroidManifest.xml:16:17-77
+32-->D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\AndroidManifest.xml:16:27-74
+33            </intent-filter>
+34        </activity>
+35
+36        <provider
+36-->[androidx.emoji2:emoji2:1.3.0] C:\Users\deepx\.gradle\caches\9.3.1\transforms\c2677622b6a6c7a71f8122fa6b621ee0\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+37            android:name="androidx.startup.InitializationProvider"
+37-->[androidx.emoji2:emoji2:1.3.0] C:\Users\deepx\.gradle\caches\9.3.1\transforms\c2677622b6a6c7a71f8122fa6b621ee0\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+38            android:authorities="com.artsfellow.app.androidx-startup"
+38-->[androidx.emoji2:emoji2:1.3.0] C:\Users\deepx\.gradle\caches\9.3.1\transforms\c2677622b6a6c7a71f8122fa6b621ee0\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+39            android:exported="false" >
+39-->[androidx.emoji2:emoji2:1.3.0] C:\Users\deepx\.gradle\caches\9.3.1\transforms\c2677622b6a6c7a71f8122fa6b621ee0\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+40            <meta-data
+40-->[androidx.emoji2:emoji2:1.3.0] C:\Users\deepx\.gradle\caches\9.3.1\transforms\c2677622b6a6c7a71f8122fa6b621ee0\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+41                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+41-->[androidx.emoji2:emoji2:1.3.0] C:\Users\deepx\.gradle\caches\9.3.1\transforms\c2677622b6a6c7a71f8122fa6b621ee0\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+42                android:value="androidx.startup" />
+42-->[androidx.emoji2:emoji2:1.3.0] C:\Users\deepx\.gradle\caches\9.3.1\transforms\c2677622b6a6c7a71f8122fa6b621ee0\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+43            <meta-data
+43-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\deepx\.gradle\caches\9.3.1\transforms\0413b59a0a5aac163bcd2e31284f3fd3\workspace\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+44                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+44-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\deepx\.gradle\caches\9.3.1\transforms\0413b59a0a5aac163bcd2e31284f3fd3\workspace\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+45                android:value="androidx.startup" />
+45-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\deepx\.gradle\caches\9.3.1\transforms\0413b59a0a5aac163bcd2e31284f3fd3\workspace\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+46            <meta-data
+46-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\deepx\.gradle\caches\9.3.1\transforms\10031bd9c674a20abb035cc7ecef6f26\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+47                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+47-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\deepx\.gradle\caches\9.3.1\transforms\10031bd9c674a20abb035cc7ecef6f26\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+48                android:value="androidx.startup" />
+48-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\deepx\.gradle\caches\9.3.1\transforms\10031bd9c674a20abb035cc7ecef6f26\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+49        </provider>
+50
+51        <activity
+51-->[androidx.compose.ui:ui-test-manifest:1.6.1] C:\Users\deepx\.gradle\caches\9.3.1\transforms\fb25f57cde98533006c5eae1ae84ae27\workspace\transformed\ui-test-manifest-1.6.1\AndroidManifest.xml:23:9-25:39
+52            android:name="androidx.activity.ComponentActivity"
+52-->[androidx.compose.ui:ui-test-manifest:1.6.1] C:\Users\deepx\.gradle\caches\9.3.1\transforms\fb25f57cde98533006c5eae1ae84ae27\workspace\transformed\ui-test-manifest-1.6.1\AndroidManifest.xml:24:13-63
+53            android:exported="true" />
+53-->[androidx.compose.ui:ui-test-manifest:1.6.1] C:\Users\deepx\.gradle\caches\9.3.1\transforms\fb25f57cde98533006c5eae1ae84ae27\workspace\transformed\ui-test-manifest-1.6.1\AndroidManifest.xml:25:13-36
+54        <activity
+54-->[androidx.compose.ui:ui-tooling-android:1.6.1] C:\Users\deepx\.gradle\caches\9.3.1\transforms\04b9c5453ac3c07a6520f7be5a3ebcd9\workspace\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+55            android:name="androidx.compose.ui.tooling.PreviewActivity"
+55-->[androidx.compose.ui:ui-tooling-android:1.6.1] C:\Users\deepx\.gradle\caches\9.3.1\transforms\04b9c5453ac3c07a6520f7be5a3ebcd9\workspace\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+56            android:exported="true" />
+56-->[androidx.compose.ui:ui-tooling-android:1.6.1] C:\Users\deepx\.gradle\caches\9.3.1\transforms\04b9c5453ac3c07a6520f7be5a3ebcd9\workspace\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+57
+58        <receiver
+58-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\deepx\.gradle\caches\9.3.1\transforms\10031bd9c674a20abb035cc7ecef6f26\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+59            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+59-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\deepx\.gradle\caches\9.3.1\transforms\10031bd9c674a20abb035cc7ecef6f26\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+60            android:directBootAware="false"
+60-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\deepx\.gradle\caches\9.3.1\transforms\10031bd9c674a20abb035cc7ecef6f26\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+61            android:enabled="true"
+61-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\deepx\.gradle\caches\9.3.1\transforms\10031bd9c674a20abb035cc7ecef6f26\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+62            android:exported="true"
+62-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\deepx\.gradle\caches\9.3.1\transforms\10031bd9c674a20abb035cc7ecef6f26\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+63            android:permission="android.permission.DUMP" >
+63-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\deepx\.gradle\caches\9.3.1\transforms\10031bd9c674a20abb035cc7ecef6f26\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+64            <intent-filter>
+64-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\deepx\.gradle\caches\9.3.1\transforms\10031bd9c674a20abb035cc7ecef6f26\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+65                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+65-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\deepx\.gradle\caches\9.3.1\transforms\10031bd9c674a20abb035cc7ecef6f26\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+65-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\deepx\.gradle\caches\9.3.1\transforms\10031bd9c674a20abb035cc7ecef6f26\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+66            </intent-filter>
+67            <intent-filter>
+67-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\deepx\.gradle\caches\9.3.1\transforms\10031bd9c674a20abb035cc7ecef6f26\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+68                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+68-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\deepx\.gradle\caches\9.3.1\transforms\10031bd9c674a20abb035cc7ecef6f26\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+68-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\deepx\.gradle\caches\9.3.1\transforms\10031bd9c674a20abb035cc7ecef6f26\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+69            </intent-filter>
+70            <intent-filter>
+70-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\deepx\.gradle\caches\9.3.1\transforms\10031bd9c674a20abb035cc7ecef6f26\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+71                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+71-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\deepx\.gradle\caches\9.3.1\transforms\10031bd9c674a20abb035cc7ecef6f26\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+71-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\deepx\.gradle\caches\9.3.1\transforms\10031bd9c674a20abb035cc7ecef6f26\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+72            </intent-filter>
+73            <intent-filter>
+73-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\deepx\.gradle\caches\9.3.1\transforms\10031bd9c674a20abb035cc7ecef6f26\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+74                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+74-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\deepx\.gradle\caches\9.3.1\transforms\10031bd9c674a20abb035cc7ecef6f26\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+74-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\deepx\.gradle\caches\9.3.1\transforms\10031bd9c674a20abb035cc7ecef6f26\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+75            </intent-filter>
+76        </receiver>
+77    </application>
+78
+79</manifest>
+
+Merged manifest saved to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_manifest\debug\processDebugMainManifest\AndroidManifest.xml
+Resolve mutations for :app:processDebugManifest (Thread[#2036,Execution worker Thread 7,5,main]) started.
+:app:processDebugManifest (Thread[#2036,Execution worker Thread 7,5,main]) started.
+
+> Task :app:processDebugManifest UP-TO-DATE
+Caching disabled for task ':app:processDebugManifest' because:
+  Build cache is disabled
+Skipping task ':app:processDebugManifest' as it is up-to-date.
+Resolve mutations for :app:processDebugManifestForPackage (Thread[#2036,Execution worker Thread 7,5,main]) started.
+:app:processDebugManifestForPackage (Thread[#2036,Execution worker Thread 7,5,main]) started.
+
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+Custom actions are attached to task ':app:processDebugManifestForPackage'.
+Caching disabled for task ':app:processDebugManifestForPackage' because:
+  Build cache is disabled
+Skipping task ':app:processDebugManifestForPackage' as it is up-to-date.
+Resolve mutations for :app:javaPreCompileDebug (Thread[#2036,Execution worker Thread 7,5,main]) started.
+:app:javaPreCompileDebug (Thread[#2036,Execution worker Thread 7,5,main]) started.
+
+> Task :app:javaPreCompileDebug UP-TO-DATE
+Caching disabled for task ':app:javaPreCompileDebug' because:
+  Build cache is disabled
+Skipping task ':app:javaPreCompileDebug' as it is up-to-date.
+Resolve mutations for :app:generateDebugAssets (Thread[#2036,Execution worker Thread 7,5,main]) started.
+:app:generateDebugAssets (Thread[#2036,Execution worker Thread 7,5,main]) started.
+
+> Task :app:generateDebugAssets UP-TO-DATE
+Skipping task ':app:generateDebugAssets' as it has no actions.
+Resolve mutations for :app:mergeDebugAssets (Thread[#2036,Execution worker Thread 7,5,main]) started.
+:app:mergeDebugAssets (Thread[#2036,Execution worker Thread 7,5,main]) started.
+
+> Task :app:mergeDebugAssets UP-TO-DATE
+Caching disabled for AarTransform: C:\Users\deepx\.gradle\caches\9.3.1\transforms\6abc9f17b936e9e449e999593f85b3ba\workspace\transformed\material-icons-extended-release because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for task ':app:mergeDebugAssets' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':app:mergeDebugAssets' as it is up-to-date.
+Resolve mutations for :app:compressDebugAssets (Thread[#2036,Execution worker Thread 7,5,main]) started.
+:app:compressDebugAssets (Thread[#2036,Execution worker Thread 7,5,main]) started.
+
+> Task :app:compressDebugAssets UP-TO-DATE
+Caching disabled for task ':app:compressDebugAssets' because:
+  Build cache is disabled
+Skipping task ':app:compressDebugAssets' as it is up-to-date.
+Resolve mutations for :app:desugarDebugFileDependencies (Thread[#2036,Execution worker Thread 7,5,main]) started.
+:app:desugarDebugFileDependencies (Thread[#2036,Execution worker Thread 7,5,main]) started.
+
+> Task :app:desugarDebugFileDependencies UP-TO-DATE
+Caching disabled for task ':app:desugarDebugFileDependencies' because:
+  Build cache is disabled
+Skipping task ':app:desugarDebugFileDependencies' as it is up-to-date.
+Resolve mutations for :app:checkDebugDuplicateClasses (Thread[#2036,Execution worker Thread 7,5,main]) started.
+:app:checkDebugDuplicateClasses (Thread[#2036,Execution worker Thread 7,5,main]) started.
+
+> Task :app:mergeDebugResources
+Caching disabled for AarTransform: C:\Users\deepx\.gradle\caches\9.3.1\transforms\6abc9f17b936e9e449e999593f85b3ba\workspace\transformed\material-icons-extended-release because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for task ':app:mergeDebugResources' because:
+  Build cache is disabled
+Task ':app:mergeDebugResources' is not up-to-date because:
+  Input property 'resourcesComputer.librarySourceSets' file C:\Users\deepx\.gradle\caches\9.3.1\transforms\6abc9f17b936e9e449e999593f85b3ba\workspace\transformed\material-icons-extended-release\res\values has been added.
+  Input property 'resourcesComputer.librarySourceSets' file C:\Users\deepx\.gradle\caches\9.3.1\transforms\6abc9f17b936e9e449e999593f85b3ba\workspace\transformed\material-icons-extended-release\res\values\values.xml has been added.
+Changed Resource sets: full task run!
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values\values.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values_values.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-de\values-de.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-de_values-de.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-hi\values-hi.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-hi_values-hi.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-lo\values-lo.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-lo_values-lo.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-pt\values-pt.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-pt_values-pt.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-lt\values-lt.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-lt_values-lt.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-hr\values-hr.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-hr_values-hr.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-lv\values-lv.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-lv_values-lv.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-hu\values-hu.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-hu_values-hu.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-en-rIN\values-en-rIN.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-en-rIN_values-en-rIN.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-hy\values-hy.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-hy_values-hy.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-uk\values-uk.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-uk_values-uk.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-v16\values-v16.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-v16_values-v16.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-ur\values-ur.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-ur_values-ur.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-mk\values-mk.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-mk_values-mk.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-is\values-is.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-is_values-is.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-af\values-af.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-af_values-af.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-am\values-am.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-am_values-am.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-iw\values-iw.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-iw_values-iw.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-zh-rTW\values-zh-rTW.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-zh-rTW_values-zh-rTW.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-ms\values-ms.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-ms_values-ms.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-mr\values-mr.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-mr_values-mr.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-uz\values-uz.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-uz_values-uz.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-fr-rCA\values-fr-rCA.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-fr-rCA_values-fr-rCA.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-it\values-it.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-it_values-it.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-ar\values-ar.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-ar_values-ar.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-in\values-in.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-in_values-in.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-el\values-el.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-el_values-el.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-my\values-my.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-my_values-my.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-es-rUS\values-es-rUS.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-es-rUS_values-es-rUS.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-zh-rHK\values-zh-rHK.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-zh-rHK_values-zh-rHK.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-et\values-et.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-et_values-et.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-eu\values-eu.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-eu_values-eu.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-az\values-az.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-az_values-az.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-zu\values-zu.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-zu_values-zu.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-ru\values-ru.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-ru_values-ru.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-nb\values-nb.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-nb_values-nb.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-ne\values-ne.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-ne_values-ne.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-as\values-as.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-as_values-as.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-zh-rCN\values-zh-rCN.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-zh-rCN_values-zh-rCN.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-v21\values-v21.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-v21_values-v21.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-ja\values-ja.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-ja_values-ja.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-be\values-be.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-be_values-be.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-en-rGB\values-en-rGB.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-en-rGB_values-en-rGB.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-pt-rPT\values-pt-rPT.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-pt-rPT_values-pt-rPT.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-kk\values-kk.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-kk_values-kk.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-si\values-si.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-si_values-si.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-vi\values-vi.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-vi_values-vi.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-bn\values-bn.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-bn_values-bn.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-ca\values-ca.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-ca_values-ca.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-bs\values-bs.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-bs_values-bs.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-fi\values-fi.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-fi_values-fi.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-fa\values-fa.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-fa_values-fa.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-sr\values-sr.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-sr_values-sr.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-bg\values-bg.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-bg_values-bg.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-en-rCA\values-en-rCA.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-en-rCA_values-en-rCA.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-tl\values-tl.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-tl_values-tl.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-pa\values-pa.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-pa_values-pa.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-ko\values-ko.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-ko_values-ko.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-ta\values-ta.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-ta_values-ta.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-gl\values-gl.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-gl_values-gl.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-ka\values-ka.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-ka_values-ka.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-en-rXC\values-en-rXC.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-en-rXC_values-en-rXC.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-fr\values-fr.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-fr_values-fr.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-gu\values-gu.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-gu_values-gu.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-km\values-km.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-km_values-km.arsc.flat
+Compiling image file D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\res\drawable\gallery_art_3.png
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-sw\values-sw.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-sw_values-sw.arsc.flat
+Compiling file D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\res\drawable\gallery_art_3.png to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\drawable_gallery_art_3.png.flat
+Compiling image file D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\res\drawable\gallery_art_1.png
+Compiling file D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\res\drawable\gallery_art_1.png to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\drawable_gallery_art_1.png.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-kn\values-kn.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-kn_values-kn.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-th\values-th.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-th_values-th.arsc.flat
+Compiling image file D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\res\drawable\paint_smear.png
+Compiling file D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\res\drawable\paint_smear.png to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\drawable_paint_smear.png.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-sk\values-sk.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-sk_values-sk.arsc.flat
+Compiling image file D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\res\drawable\gallery_art_2.png
+Compiling file D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\res\drawable\gallery_art_2.png to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\drawable_gallery_art_2.png.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-sv\values-sv.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-sv_values-sv.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-ky\values-ky.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-ky_values-ky.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-pl\values-pl.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-pl_values-pl.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-mn\values-mn.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-mn_values-mn.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-da\values-da.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-da_values-da.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-or\values-or.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-or_values-or.arsc.flat
+Compiling image file D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\res\drawable\classical_art.png
+Compiling file D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\res\drawable\classical_art.png to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\drawable_classical_art.png.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-ml\values-ml.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-ml_values-ml.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-pt-rBR\values-pt-rBR.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-pt-rBR_values-pt-rBR.arsc.flat
+Compiling image file D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\res\drawable\money_bg.png
+Compiling file D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\res\drawable\money_bg.png to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\drawable_money_bg.png.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-es\values-es.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-es_values-es.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-b+sr+Latn\values-b+sr+Latn.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-b+sr+Latn_values-b+sr+Latn.arsc.flat
+Compiling image file D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\res\drawable\floral_art.png
+Compiling file D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\res\drawable\floral_art.png to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\drawable_floral_art.png.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-nl\values-nl.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-nl_values-nl.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-ro\values-ro.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-ro_values-ro.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-en-rAU\values-en-rAU.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-en-rAU_values-en-rAU.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-sl\values-sl.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-sl_values-sl.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-sq\values-sq.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-sq_values-sq.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-cs\values-cs.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-cs_values-cs.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-te\values-te.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-te_values-te.arsc.flat
+Compiling XML table D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir\values-tr\values-tr.xml to D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\values-tr_values-tr.arsc.flat
+Resolve mutations for :app:processDebugResources (Thread[#2037,Execution worker Thread 8,5,main]) started.
+:app:processDebugResources (Thread[#2037,Execution worker Thread 8,5,main]) started.
+Resolve mutations for :app:mergeDebugJniLibFolders (Thread[#2031,Execution worker Thread 2,5,main]) started.
+:app:mergeDebugJniLibFolders (Thread[#2031,Execution worker Thread 2,5,main]) started.
+
+> Task :app:mergeDebugJniLibFolders UP-TO-DATE
+Caching disabled for task ':app:mergeDebugJniLibFolders' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':app:mergeDebugJniLibFolders' as it is up-to-date.
+Resolve mutations for :app:mergeDebugNativeLibs (Thread[#2041,Execution worker Thread 12,5,main]) started.
+:app:mergeDebugNativeLibs (Thread[#2041,Execution worker Thread 12,5,main]) started.
+
+> Task :app:checkDebugDuplicateClasses
+Caching disabled for AarToClassTransform: C:\Users\deepx\.gradle\caches\modules-2\files-2.1\androidx.compose.material\material-icons-extended-android\1.6.1\9fe4638e14538df86c783aee75f0b827da037bbb\material-icons-extended-release.aar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for EnumerateClassesTransform: C:\Users\deepx\.gradle\caches\9.3.1\transforms\4783d19e2c434876b8591dd957565018\workspace\transformed\material-icons-extended-release-runtime.jar because:
+  Build cache is disabled
+Caching disabled for task ':app:checkDebugDuplicateClasses' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':app:checkDebugDuplicateClasses' is not up-to-date because:
+  Input property 'enumeratedClasses' file C:\Users\deepx\.gradle\caches\9.3.1\transforms\0b8afa9a895eb6b194198ff7b4d94a8d\workspace\transformed\material-icons-extended-release-runtime has been added.
+
+> Task :app:mergeDebugNativeLibs NO-SOURCE
+Caching disabled for AarTransform: C:\Users\deepx\.gradle\caches\9.3.1\transforms\6abc9f17b936e9e449e999593f85b3ba\workspace\transformed\material-icons-extended-release because:
+  Build cache is disabled
+  Caching not enabled.
+Skipping task ':app:mergeDebugNativeLibs' as it has no source files and no previous output files.
+Resolve mutations for :app:mergeExtDexDebug (Thread[#2041,Execution worker Thread 12,5,main]) started.
+:app:mergeExtDexDebug (Thread[#2041,Execution worker Thread 12,5,main]) started.
+
+> Task :app:processDebugResources
+Caching disabled for AarResourcesCompilerTransform: C:\Users\deepx\.gradle\caches\9.3.1\transforms\6abc9f17b936e9e449e999593f85b3ba\workspace\transformed\material-icons-extended-release because:
+  Build cache is disabled
+Caching disabled for LibrarySymbolTableTransform: C:\Users\deepx\.gradle\caches\9.3.1\transforms\6abc9f17b936e9e449e999593f85b3ba\workspace\transformed\material-icons-extended-release because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for task ':app:processDebugResources' because:
+  Build cache is disabled
+Task ':app:processDebugResources' is not up-to-date because:
+  Input property 'dependenciesFileCollection' file C:\Users\deepx\.gradle\caches\9.3.1\transforms\3f105a56de6fdb8c03b3aaf5c607f643\workspace\transformed\androidx.compose.material.icons.extended-r.txt has been added.
+  Input property 'inputResourcesDir' file D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\drawable_classical_art.png.flat has changed.
+  Input property 'inputResourcesDir' file D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\merged_res\debug\mergeDebugResources\drawable_floral_art.png.flat has changed.
+  and more...
+AAPT2 aapt2-9.1.0-14792394-windows Daemon #0: starting
+Aapt output file D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\linked_resources_binary_format\debug\processDebugResources\linked-resources-binary-format-debug.ap_
+
+> Task :app:mergeExtDexDebug
+Caching disabled for IdentityTransform: C:\Users\deepx\.gradle\caches\9.3.1\transforms\4783d19e2c434876b8591dd957565018\workspace\transformed\material-icons-extended-release-runtime.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for DexingNoClasspathTransform: C:\Users\deepx\.gradle\caches\9.3.1\transforms\4783d19e2c434876b8591dd957565018\workspace\transformed\material-icons-extended-release-runtime.jar because:
+  Build cache is disabled
+Running dexing transform non-incrementally for 'C:\Users\deepx\.gradle\caches\9.3.1\transforms\4783d19e2c434876b8591dd957565018\workspace\transformed\material-icons-extended-release-runtime.jar'
+Caching disabled for DexingOutputSplitTransform: C:\Users\deepx\.gradle\caches\9.3.1\transforms\a7c0a4f0ac6addc0fd2c6027f08a9266\workspace\transformed\material-icons-extended-release-runtime because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for task ':app:mergeExtDexDebug' because:
+  Build cache is disabled
+Task ':app:mergeExtDexDebug' is not up-to-date because:
+  Input property 'dexDirs' file C:\Users\deepx\.gradle\caches\9.3.1\transforms\a7c0a4f0ac6addc0fd2c6027f08a9266\workspace\transformed\material-icons-extended-release-runtime\material-icons-extended-release-runtime_dex\classes.dex has been added.
+
+Resolve mutations for :app:compileDebugKotlin (Thread[#2037,Execution worker Thread 8,5,main]) started.
+:app:compileDebugKotlin (Thread[#2037,Execution worker Thread 8,5,main]) started.
+
+> Task :app:mergeExtDexDebug
+Merging to 'D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\dex\debug\mergeExtDexDebug' with D8 from all or a subset of dex files in C:\Users\deepx\.gradle\caches\9.3.1\transforms\75eb631fe459c459c62cf18070643465\workspace\transformed\navigation-common-2.7.7-runtime\navigation-common-2.7.7-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\05ed46ce5d217d52af4232738a626626\workspace\transformed\navigation-runtime-2.7.7-runtime\navigation-runtime-2.7.7-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\a9fabf1a8b816280078da6020b773055\workspace\transformed\navigation-compose-2.7.7-runtime\navigation-compose-2.7.7-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\9f8aa18c3c597a8e9015186f0587d372\workspace\transformed\material3-release-runtime\material3-release-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\515e1e65dce6b3d4012efe40008b0ea2\workspace\transformed\coil-compose-2.6.0-runtime\coil-compose-2.6.0-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\e7894d158ff7fe2127a4b21736de6081\workspace\transformed\coil-compose-base-2.6.0-runtime\coil-compose-base-2.6.0-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\f5672c29b9cb7fa2cfb36a713def6a19\workspace\transformed\material-release-runtime\material-release-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\373dca9a24b241a8f49431a5f6b8f842\workspace\transformed\material-icons-core-release-runtime\material-icons-core-release-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\a7c0a4f0ac6addc0fd2c6027f08a9266\workspace\transformed\material-icons-extended-release-runtime\material-icons-extended-release-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\eac7e11ef0f412faac878e64084fffde\workspace\transformed\material-ripple-release-runtime\material-ripple-release-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\5827451d98a259806733e8e92a224445\workspace\transformed\animation-core-release-runtime\animation-core-release-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\b48f34b5488d991c1a09b4c62cfaea80\workspace\transformed\animation-release-runtime\animation-release-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\bd2c7984f667f426631b4ebae1cdf54d\workspace\transformed\foundation-layout-release-runtime\foundation-layout-release-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\4de81ae5a6f4547b26aa00f260ff0b46\workspace\transformed\foundation-release-runtime\foundation-release-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\61c8738a1555757346b58239f3715337\workspace\transformed\ui-tooling-data-release-runtime\ui-tooling-data-release-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\bdd6154cbc9ab0eaee77e8b5fe1cf5a8\workspace\transformed\ui-unit-release-runtime\ui-unit-release-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\352beddfd598cf6982cb085381031f8c\workspace\transformed\ui-geometry-release-runtime\ui-geometry-release-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\7252180f8ac26cc8a826bfcb6e57e50a\workspace\transformed\ui-util-release-runtime\ui-util-release-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\7d575d42d9e6891be4f030eae7855401\workspace\transformed\ui-tooling-preview-release-runtime\ui-tooling-preview-release-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\bc3a07eeb0705e39af4f929e1f9050e6\workspace\transformed\ui-graphics-release-runtime\ui-graphics-release-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\4c1bffb1f2b3412006c8935eae88f33a\workspace\transformed\ui-text-release-runtime\ui-text-release-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\f21d8dd6df7967d5ca7694fcb419c368\workspace\transformed\emoji2-1.3.0-runtime\emoji2-1.3.0-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\be66f51a40fdfaee209e9adee754a604\workspace\transformed\lifecycle-process-2.7.0-runtime\lifecycle-process-2.7.0-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\1717bc8eef932029d3d2d20a8a85d793\workspace\transformed\lifecycle-livedata-core-2.7.0-runtime\lifecycle-livedata-core-2.7.0-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\431b536018efc307e0a6e170c6967a18\workspace\transformed\lifecycle-viewmodel-savedstate-2.7.0-runtime\lifecycle-viewmodel-savedstate-2.7.0-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\fc80b8b559d2804c8fba575b8f666b26\workspace\transformed\lifecycle-viewmodel-ktx-2.7.0-runtime\lifecycle-viewmodel-ktx-2.7.0-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\2f1f12de5792c5e4e2b02b9106abc306\workspace\transformed\savedstate-ktx-1.2.1-runtime\savedstate-ktx-1.2.1-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\34136027b9f8c959fe4fee5fc241af5d\workspace\transformed\savedstate-1.2.1-runtime\savedstate-1.2.1-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\aa0da153694378d20ad0c0fb9ef1dcfb\workspace\transformed\lifecycle-common-2.7.0\lifecycle-common-2.7.0_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\ebe16676cd1ba7c038ca08ea1c22874b\workspace\transformed\lifecycle-viewmodel-2.7.0-runtime\lifecycle-viewmodel-2.7.0-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\0c0a99774ba59c8d8e73cb840dc7683c\workspace\transformed\coil-2.6.0-runtime\coil-2.6.0-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\8cdbdd3ffb1309995034a4b4d61c647f\workspace\transformed\coil-base-2.6.0-runtime\coil-base-2.6.0-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\7cbd6fb8bc65611aa7a0e5672a38a6b0\workspace\transformed\lifecycle-runtime-2.7.0-runtime\lifecycle-runtime-2.7.0-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\7f7ded2b30bc9a1483eab7a6ea9f3242\workspace\transformed\lifecycle-runtime-ktx-2.7.0-runtime\lifecycle-runtime-ktx-2.7.0-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\3432f7cb83fd2623a7b09fa68deb67df\workspace\transformed\lifecycle-viewmodel-compose-2.7.0-runtime\lifecycle-viewmodel-compose-2.7.0-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\ab20e7d5761f9beabcc116eaad6cb706\workspace\transformed\accompanist-drawablepainter-0.32.0-runtime\accompanist-drawablepainter-0.32.0-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\112fda98ae5d2647bc83917873965df6\workspace\transformed\ui-release-runtime\ui-release-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\0513ca63e24f8988f3d31d98eef4b922\workspace\transformed\ui-tooling-release-runtime\ui-tooling-release-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\5a88b79ae93ac17725b76a86c8ec083a\workspace\transformed\activity-compose-1.8.2-runtime\activity-compose-1.8.2-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\2a7b8cc055a3e1def8317dd22785ffc0\workspace\transformed\activity-ktx-1.8.2-runtime\activity-ktx-1.8.2-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\6d283239c017b8be70cd5fa203006b49\workspace\transformed\activity-1.8.2-runtime\activity-1.8.2-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\62064f71e2df0b3192cff354d0cc8ce2\workspace\transformed\autofill-1.0.0-runtime\autofill-1.0.0-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\50a1c5316bd19b397566c5f0396882c0\workspace\transformed\appcompat-resources-1.6.1-runtime\appcompat-resources-1.6.1-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\dcaa6b8a2d8af93c4a9dfab337e21694\workspace\transformed\vectordrawable-animated-1.1.0-runtime\vectordrawable-animated-1.1.0-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\db5c0a79bf22d0722f3a83154ce7261b\workspace\transformed\vectordrawable-1.1.0-runtime\vectordrawable-1.1.0-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\9db6711234c624a7615bdb19787574a0\workspace\transformed\core-1.12.0-runtime\core-1.12.0-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\aa752018d2569e9b55be7416eb80de0f\workspace\transformed\customview-poolingcontainer-1.0.0-runtime\customview-poolingcontainer-1.0.0-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\e3562c1e9f9fc82253b21447f52a090f\workspace\transformed\core-ktx-1.12.0-runtime\core-ktx-1.12.0-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\f3f70deec71f78ca7279e3949ef6c8f2\workspace\transformed\runtime-saveable-release-runtime\runtime-saveable-release-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\070f2e4fb581efc410cc1ccc16dc3b1a\workspace\transformed\runtime-release-runtime\runtime-release-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\de13dda9718bcf360c18a22304fa7e0a\workspace\transformed\annotation-experimental-1.4.0-runtime\annotation-experimental-1.4.0-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\5a55b977096bfe2827f95a8bc05f5cec\workspace\transformed\kotlinx-coroutines-core-jvm-1.7.3\kotlinx-coroutines-core-jvm-1.7.3_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\72c48a7a227ea920aebabaa3e203af80\workspace\transformed\kotlinx-coroutines-android-1.7.3\kotlinx-coroutines-android-1.7.3_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\c4f5fe440da5c2effc7096c26200e97c\workspace\transformed\okhttp-4.12.0\okhttp-4.12.0_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\daf9c8ea3c38db22b9c7044fc0d98e51\workspace\transformed\versionedparcelable-1.1.1-runtime\versionedparcelable-1.1.1-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\c3593d4589b53a662ba89ba13fdc937e\workspace\transformed\collection-jvm-1.4.0\collection-jvm-1.4.0_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\c05a3bf97440e34ed9de5b3e09232340\workspace\transformed\interpolator-1.0.0-runtime\interpolator-1.0.0-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\a36b7e5fdb052e41fef050ad724920d2\workspace\transformed\core-runtime-2.2.0-runtime\core-runtime-2.2.0-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\725e1c5a39caa0822d0c9678695d2f70\workspace\transformed\core-common-2.2.0\core-common-2.2.0_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\661ce08f913685de464e6e435562732a\workspace\transformed\profileinstaller-1.3.1-runtime\profileinstaller-1.3.1-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\0c5bfb44574a16ce4dfdd89d6e3987c3\workspace\transformed\startup-runtime-1.1.1-runtime\startup-runtime-1.1.1-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\02087946781864793bbc240b597185ff\workspace\transformed\tracing-1.0.0-runtime\tracing-1.0.0-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\f1d99ff356bd0317a6798813ec1d88eb\workspace\transformed\exifinterface-1.3.7-runtime\exifinterface-1.3.7-runtime_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\8223bd00a16788b252dbabdb689531fc\workspace\transformed\concurrent-futures-1.1.0\concurrent-futures-1.1.0_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\7ce902c53a34419c1c9a61eacede6f7f\workspace\transformed\annotation-jvm-1.7.1\annotation-jvm-1.7.1_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\a45cbf8279f712e48cb183546709e930\workspace\transformed\okio-jvm-3.8.0\okio-jvm-3.8.0_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\cbff1b3b316986ee511bd6311f215c6f\workspace\transformed\kotlin-stdlib-2.2.10\kotlin-stdlib-2.2.10_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\9cbfb55156b0647700a1116edb11ff9a\workspace\transformed\annotations-23.0.0\annotations-23.0.0_dex, C:\Users\deepx\.gradle\caches\9.3.1\transforms\70491f5a9665703b7d1c14e9f7ab0eb4\workspace\transformed\listenablefuture-1.0\listenablefuture-1.0_dex, and from all global synthetics files in 
+
+Resolve mutations for :app:mergeLibDexDebug (Thread[#2040,Execution worker Thread 11,5,main]) started.
+:app:mergeLibDexDebug (Thread[#2040,Execution worker Thread 11,5,main]) started.
+
+> Task :app:mergeLibDexDebug UP-TO-DATE
+Caching disabled for task ':app:mergeLibDexDebug' because:
+  Build cache is disabled
+Skipping task ':app:mergeLibDexDebug' as it is up-to-date.
+Resolve mutations for :app:stripDebugDebugSymbols (Thread[#2040,Execution worker Thread 11,5,main]) started.
+:app:stripDebugDebugSymbols (Thread[#2040,Execution worker Thread 11,5,main]) started.
+
+> Task :app:stripDebugDebugSymbols NO-SOURCE
+Skipping task ':app:stripDebugDebugSymbols' as it has no source files and no previous output files.
+Resolve mutations for :app:validateSigningDebug (Thread[#2040,Execution worker Thread 11,5,main]) started.
+:app:validateSigningDebug (Thread[#2040,Execution worker Thread 11,5,main]) started.
+
+> Task :app:compileDebugKotlin
+Caching disabled for AarToClassTransform: C:\Users\deepx\.gradle\caches\modules-2\files-2.1\androidx.compose.material\material-icons-extended-android\1.6.1\9fe4638e14538df86c783aee75f0b827da037bbb\material-icons-extended-release.aar because:
+  Build cache is disabled
+  Caching not enabled.
+Adding -Xuse-inline-scopes-numbers Kotlin compiler flag for task :app:compileDebugAndroidTestKotlin
+GradleBuildProject.Builder should not be accessed through AnalyticsConfiguratorService after AnalyticsService is created. Analytics information of this build might be incomplete.
+Caching disabled for BuildToolsApiClasspathEntrySnapshotTransform: D:\Application\Antigravity data\ARTsFellow Android app\app\build\intermediates\compile_and_runtime_r_class_jar\debug\processDebugResources\R.jar because:
+  Build cache is disabled
+Caching disabled for BuildToolsApiClasspathEntrySnapshotTransform: C:\Users\deepx\.gradle\caches\9.3.1\transforms\214a33f20441c54a5c77737b7fc5f81e\workspace\transformed\material-icons-extended-release-api.jar because:
+  Build cache is disabled
+Caching disabled for task ':app:compileDebugKotlin' because:
+  Build cache is disabled
+Task ':app:compileDebugKotlin' is not up-to-date because:
+  Input property 'classpathSnapshotProperties.classpathSnapshot' file C:\Users\deepx\.gradle\caches\9.3.1\transforms\a87bd8ad3d0293db3ae768c71f0fe014\workspace\transformed\R_jar-snapshot.bin has been removed.
+  Input property 'classpathSnapshotProperties.classpathSnapshot' file C:\Users\deepx\.gradle\caches\9.3.1\transforms\02a6bb6b7f5668bb55f8396b08da96a5\workspace\transformed\R_jar-snapshot.bin has been added.
+  Input property 'classpathSnapshotProperties.classpathSnapshot' file C:\Users\deepx\.gradle\caches\9.3.1\transforms\ffd21e365d9982e5f836afcb1f040ddb\workspace\transformed\material-icons-extended-release-api_jar-snapshot.bin has been added.
+  and more...
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\debug\kotlin', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\debug\java', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\debug\kotlin', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\debug\java', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\debug\kotlin', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\debug\java', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\kotlin', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\kotlin', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\kotlin', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\debug\java', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\kotlin', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\debug\kotlin', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\debug\kotlin', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\debug\java', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\debug\kotlin', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\debug\java', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\debug\kotlin', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\debug\java', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\kotlin', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\kotlin', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\kotlin', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\debug\java', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\kotlin', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\debug\kotlin', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\debug\kotlin', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\debug\java', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\debug\kotlin', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\debug\java', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\debug\kotlin', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\debug\java', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\kotlin', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\kotlin', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\kotlin', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\debug\java', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\kotlin', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\debug\kotlin', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\debug\kotlin', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\debug\java', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\debug\kotlin', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\debug\java', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\debug\kotlin', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\debug\java', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\kotlin', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\kotlin', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\kotlin', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\debug\java', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\kotlin', not found
+file or directory 'D:\Application\Antigravity data\ARTsFellow Android app\app\src\debug\kotlin', not found
+Kotlin source files: D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\java\com\artsfellow\app\data\repository\SampleRepositoryImpl.kt, D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\java\com\artsfellow\app\domain\models\SampleModel.kt, D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\java\com\artsfellow\app\domain\repository\SampleRepository.kt, D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\java\com\artsfellow\app\domain\usecase\GetSampleUseCase.kt, D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\java\com\artsfellow\app\MainActivity.kt, D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\java\com\artsfellow\app\presentation\account\AccountDisabledPopup.kt, D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\java\com\artsfellow\app\presentation\account\CommandCenterScreen.kt, D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\java\com\artsfellow\app\presentation\account\OrdersScreen.kt, D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\java\com\artsfellow\app\presentation\account\ProfileScreen.kt, D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\java\com\artsfellow\app\presentation\auth\LoginOTPScreen.kt, D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\java\com\artsfellow\app\presentation\auth\LoginQRScreen.kt, D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\java\com\artsfellow\app\presentation\auth\LoginScreen.kt, D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\java\com\artsfellow\app\presentation\cart\CartScreen.kt, D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\java\com\artsfellow\app\presentation\cart\ShippingAddressScreen.kt, D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\java\com\artsfellow\app\presentation\category\CategoryScreen.kt, D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\java\com\artsfellow\app\presentation\commission\CommissionScreen.kt, D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\java\com\artsfellow\app\presentation\components\LiveBackground.kt, D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\java\com\artsfellow\app\presentation\details\DetailsScreen.kt, D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\java\com\artsfellow\app\presentation\explore\ExploreScreen.kt, D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\java\com\artsfellow\app\presentation\gallery\GalleryScreen.kt, D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\java\com\artsfellow\app\presentation\home\BottomNavigationBar.kt, D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\java\com\artsfellow\app\presentation\home\HomeScreen.kt, D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\java\com\artsfellow\app\presentation\navigation\AppNavigation.kt, D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\java\com\artsfellow\app\presentation\navigation\Screen.kt, D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\java\com\artsfellow\app\presentation\registration\ArtistRegScreen.kt, D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\java\com\artsfellow\app\presentation\support\MessageScreen.kt, D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\java\com\artsfellow\app\presentation\theme\AnimationUtils.kt, D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\java\com\artsfellow\app\presentation\theme\Color.kt, D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\java\com\artsfellow\app\presentation\theme\Theme.kt, D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\java\com\artsfellow\app\presentation\theme\Type.kt, D:\Application\Antigravity data\ARTsFellow Android app\app\src\main\java\com\artsfellow\app\presentation\wishlist\WishlistScreen.kt
+Java source files: 
+Script source files: 
+Script file extensions: 
+Using Kotlin/JVM incremental compilation
+[KOTLIN] Kotlin compilation 'jdkHome' argument: null
+
+> Task :app:validateSigningDebug UP-TO-DATE
+Caching disabled for task ':app:validateSigningDebug' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:validateSigningDebug' as it is up-to-date.
+Resolve mutations for :app:writeDebugAppMetadata (Thread[#2040,Execution worker Thread 11,5,main]) started.
+:app:writeDebugAppMetadata (Thread[#2040,Execution worker Thread 11,5,main]) started.
+
+> Task :app:writeDebugAppMetadata UP-TO-DATE
+Caching disabled for task ':app:writeDebugAppMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:writeDebugAppMetadata' as it is up-to-date.
+Resolve mutations for :app:writeDebugSigningConfigVersions (Thread[#2040,Execution worker Thread 11,5,main]) started.
+:app:writeDebugSigningConfigVersions (Thread[#2040,Execution worker Thread 11,5,main]) started.
+
+> Task :app:writeDebugSigningConfigVersions UP-TO-DATE
+Caching disabled for task ':app:writeDebugSigningConfigVersions' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:writeDebugSigningConfigVersions' as it is up-to-date.
+
+> Task :app:compileDebugKotlin FAILED
+Options for KOTLIN DAEMON: IncrementalCompilationOptions(super=CompilationOptions(compilerMode=INCREMENTAL_COMPILER, targetPlatform=JVM, reportCategories=[0, 3], reportSeverity=2, requestedCompilationResults=[0], kotlinScriptExtensions=[]), sourceChanges=org.jetbrains.kotlin.buildtools.api.SourcesChanges$Known@35db33c3, classpathChanges=ToBeComputedByIncrementalCompiler, workingDir=D:\Application\Antigravity data\ARTsFellow Android app\app\build\kotlin\compileDebugKotlin\cacheable, multiModuleICSettings=MultiModuleICSettings(buildHistoryFile=D:\Application\Antigravity data\ARTsFellow Android app\app\build\kotlin\compileDebugKotlin\local-state\build-history.bin, useModuleDetection=true), icFeatures=IncrementalCompilationFeatures(usePreciseJavaTracking=true, withAbiSnapshot=false, preciseCompilationResultsBackup=true, keepIncrementalCompilationCachesInMemory=true, enableUnsafeIncrementalCompilationForMultiplatform=false, enableMonotonousIncrementalCompileSetExpansion=true), outputFiles=[D:\Application\Antigravity data\ARTsFellow Android app\app\build\tmp\kotlin-classes\debug, D:\Application\Antigravity data\ARTsFellow Android app\app\build\kotlin\compileDebugKotlin\cacheable, D:\Application\Antigravity data\ARTsFellow Android app\app\build\kotlin\compileDebugKotlin\local-state])
+Finished executing kotlin compiler using DAEMON strategy
+Restoring task outputs to pre-compilation state
+e: file:///D:/Application/Antigravity%20data/ARTsFellow%20Android%20app/app/src/main/java/com/artsfellow/app/presentation/home/HomeScreen.kt:106:57 Unresolved reference 'WbSunny'.
+e: file:///D:/Application/Antigravity%20data/ARTsFellow%20Android%20app/app/src/main/java/com/artsfellow/app/presentation/home/HomeScreen.kt:106:84 Unresolved reference 'NightsStay'.
+AAPT2 aapt2-9.1.0-14792394-windows Daemon #0: shutdown
+Build f76d24d1-36f6-4a96-baad-79323eeca6bf is closed
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+* Exception is:
+org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':app:compileDebugKotlin'.
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.lambda$executeIfValid$1(ExecuteActionsTaskExecuter.java:135)
+	at org.gradle.internal.Try$Failure.ifSuccessfulOrElse(Try.java:288)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:133)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:121)
+	at org.gradle.api.internal.tasks.execution.ProblemsTaskPathTrackingTaskExecuter.execute(ProblemsTaskPathTrackingTaskExecuter.java:41)
+	at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.execute(FinalizePropertiesTaskExecuter.java:46)
+	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionModeExecuter.java:51)
+	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:74)
+	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:52)
+	at org.gradle.execution.plan.DefaultNodeExecutor.executeLocalTaskNode(DefaultNodeExecutor.java:55)
+	at org.gradle.execution.plan.DefaultNodeExecutor.execute(DefaultNodeExecutor.java:34)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:355)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:343)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:339)
+	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:84)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:339)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:328)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:459)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:376)
+	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
+Caused by: org.gradle.workers.internal.DefaultWorkerExecutor$WorkExecutionException: A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+	at org.gradle.workers.internal.DefaultWorkerExecutor$WorkItemExecution.waitForCompletion(DefaultWorkerExecutor.java:289)
+	at org.gradle.internal.work.DefaultAsyncWorkTracker.lambda$waitForItemsAndGatherFailures$2(DefaultAsyncWorkTracker.java:130)
+	at org.gradle.internal.Factories$1.create(Factories.java:30)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.lambda$withoutLocks$2(DefaultWorkerLeaseService.java:344)
+	at org.gradle.internal.work.ResourceLockStatistics$1.measure(ResourceLockStatistics.java:42)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.withoutLocks(DefaultWorkerLeaseService.java:342)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.withoutLocks(DefaultWorkerLeaseService.java:326)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.withoutLock(DefaultWorkerLeaseService.java:331)
+	at org.gradle.internal.work.DefaultAsyncWorkTracker.waitForItemsAndGatherFailures(DefaultAsyncWorkTracker.java:126)
+	at org.gradle.internal.work.DefaultAsyncWorkTracker.waitForItemsAndGatherFailures(DefaultAsyncWorkTracker.java:92)
+	at org.gradle.internal.work.DefaultAsyncWorkTracker.waitForAll(DefaultAsyncWorkTracker.java:78)
+	at org.gradle.internal.work.DefaultAsyncWorkTracker.waitForCompletion(DefaultAsyncWorkTracker.java:66)
+	at org.gradle.api.internal.tasks.execution.TaskExecution$3.run(TaskExecution.java:267)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:29)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:26)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuildOperationRunner.java:47)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeAction(TaskExecution.java:244)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeActions(TaskExecution.java:227)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeWithPreviousOutputFiles(TaskExecution.java:210)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.execute(TaskExecution.java:176)
+	at org.gradle.internal.execution.steps.ExecuteStep.executeInternal(ExecuteStep.java:110)
+	at org.gradle.internal.execution.steps.ExecuteStep.access$000(ExecuteStep.java:47)
+	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:64)
+	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:61)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:61)
+	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:47)
+	at org.gradle.internal.execution.steps.CancelExecutionStep.execute(CancelExecutionStep.java:42)
+	at org.gradle.internal.execution.steps.TimeoutStep.executeWithoutTimeout(TimeoutStep.java:75)
+	at org.gradle.internal.execution.steps.TimeoutStep.execute(TimeoutStep.java:55)
+	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:51)
+	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:29)
+	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.executeMutable(RemovePreviousOutputsStep.java:70)
+	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.executeMutable(RemovePreviousOutputsStep.java:40)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:25)
+	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:62)
+	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:27)
+	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:69)
+	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:46)
+	at org.gradle.internal.execution.steps.ResolveInputChangesStep.executeMutable(ResolveInputChangesStep.java:39)
+	at org.gradle.internal.execution.steps.ResolveInputChangesStep.executeMutable(ResolveInputChangesStep.java:28)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:25)
+	at org.gradle.internal.execution.steps.BuildCacheStep.executeWithoutCache(BuildCacheStep.java:192)
+	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$execute$1(BuildCacheStep.java:76)
+	at org.gradle.internal.Either$Right.fold(Either.java:176)
+	at org.gradle.internal.execution.caching.CachingState.fold(CachingState.java:62)
+	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:74)
+	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:49)
+	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:46)
+	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:35)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.executeBecause(SkipUpToDateStep.java:75)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.lambda$execute$2(SkipUpToDateStep.java:53)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:53)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:35)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:37)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:27)
+	at org.gradle.internal.execution.steps.ResolveIncrementalCachingStateStep.executeDelegate(ResolveIncrementalCachingStateStep.java:49)
+	at org.gradle.internal.execution.steps.ResolveIncrementalCachingStateStep.executeDelegate(ResolveIncrementalCachingStateStep.java:27)
+	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:71)
+	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:39)
+	at org.gradle.internal.execution.steps.ResolveChangesStep.executeMutable(ResolveChangesStep.java:63)
+	at org.gradle.internal.execution.steps.ResolveChangesStep.executeMutable(ResolveChangesStep.java:34)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:25)
+	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:64)
+	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:42)
+	at org.gradle.internal.execution.steps.AbstractCaptureStateBeforeExecutionStep.execute(AbstractCaptureStateBeforeExecutionStep.java:77)
+	at org.gradle.internal.execution.steps.AbstractCaptureStateBeforeExecutionStep.execute(AbstractCaptureStateBeforeExecutionStep.java:46)
+	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.executeWithNonEmptySources(AbstractSkipEmptyWorkStep.java:133)
+	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.execute(AbstractSkipEmptyWorkStep.java:64)
+	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.execute(AbstractSkipEmptyWorkStep.java:36)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsStartedStep.execute(MarkSnapshottingInputsStartedStep.java:38)
+	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:36)
+	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:23)
+	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.executeMutable(HandleStaleOutputsStep.java:77)
+	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.executeMutable(HandleStaleOutputsStep.java:43)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:25)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.lambda$execute$0(AssignMutableWorkspaceStep.java:35)
+	at org.gradle.api.internal.tasks.execution.TaskExecution$4.withWorkspace(TaskExecution.java:305)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.execute(AssignMutableWorkspaceStep.java:31)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.execute(AssignMutableWorkspaceStep.java:22)
+	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:40)
+	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:23)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.lambda$execute$2(ExecuteWorkBuildOperationFiringStep.java:67)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:67)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:39)
+	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:46)
+	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:34)
+	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:44)
+	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:31)
+	at org.gradle.internal.execution.impl.DefaultExecutionEngine$1.execute(DefaultExecutionEngine.java:68)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:132)
+	... 30 more
+Caused by: org.jetbrains.kotlin.gradle.tasks.CompilationErrorException: Compilation error. See log for more details
+	at org.jetbrains.kotlin.gradle.tasks.TasksUtilsKt.throwExceptionIfCompilationFailed(tasksUtils.kt:21)
+	at org.jetbrains.kotlin.compilerRunner.GradleKotlinCompilerWork.run(GradleKotlinCompilerWork.kt:119)
+	at org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction.execute(GradleCompilerRunnerWithWorkers.kt:74)
+	at org.gradle.workers.internal.DefaultWorkerServer.execute(DefaultWorkerServer.java:68)
+	at org.gradle.workers.internal.NoIsolationWorkerFactory$1$1.create(NoIsolationWorkerFactory.java:64)
+	at org.gradle.workers.internal.NoIsolationWorkerFactory$1$1.create(NoIsolationWorkerFactory.java:61)
+	at org.gradle.internal.classloader.ClassLoaderUtils.executeInClassloader(ClassLoaderUtils.java:102)
+	at org.gradle.workers.internal.NoIsolationWorkerFactory$1.lambda$execute$0(NoIsolationWorkerFactory.java:61)
+	at org.gradle.workers.internal.AbstractWorker$1.call(AbstractWorker.java:44)
+	at org.gradle.workers.internal.AbstractWorker$1.call(AbstractWorker.java:41)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+	at org.gradle.workers.internal.AbstractWorker.executeWrappedInBuildOperation(AbstractWorker.java:41)
+	at org.gradle.workers.internal.NoIsolationWorkerFactory$1.execute(NoIsolationWorkerFactory.java:58)
+	at org.gradle.workers.internal.DefaultWorkerExecutor.lambda$submitWork$0(DefaultWorkerExecutor.java:176)
+	at org.gradle.internal.work.DefaultConditionalExecutionQueue$ExecutionRunner.runExecution(DefaultConditionalExecutionQueue.java:194)
+	at org.gradle.internal.work.DefaultConditionalExecutionQueue$ExecutionRunner.access$700(DefaultConditionalExecutionQueue.java:127)
+	at org.gradle.internal.work.DefaultConditionalExecutionQueue$ExecutionRunner$1.run(DefaultConditionalExecutionQueue.java:169)
+	at org.gradle.internal.Factories$1.create(Factories.java:30)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.lambda$withLocksAcquired$0(DefaultWorkerLeaseService.java:269)
+	at org.gradle.internal.work.ResourceLockStatistics$1.measure(ResourceLockStatistics.java:42)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.withLocksAcquired(DefaultWorkerLeaseService.java:267)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.withLocks(DefaultWorkerLeaseService.java:259)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsWorkerThread(DefaultWorkerLeaseService.java:127)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsWorkerThread(DefaultWorkerLeaseService.java:132)
+	at org.gradle.internal.work.DefaultConditionalExecutionQueue$ExecutionRunner.runBatch(DefaultConditionalExecutionQueue.java:164)
+	at org.gradle.internal.work.DefaultConditionalExecutionQueue$ExecutionRunner.run(DefaultConditionalExecutionQueue.java:133)
+	... 2 more
+
+
+BUILD FAILED in 47s
+27 actionable tasks: 7 executed, 20 up-to-date
+Watched directory hierarchies: [D:\Application\Antigravity data\ARTsFellow Android app]
